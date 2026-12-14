@@ -1,0 +1,1111 @@
+{
+  "_owner": "Member 10 (Testing + data). Dummy prices for the demo.",
+  "type": "grocery",
+  "title": "Grocery store",
+  "description": "Fruit, vegetables, dairy, atta, rice, daal, oil, spices, drinks and household items. By piece, pack, litre, dozen or kg.",
+  "name": "Servio Mart",
+  "labels": {
+    "catalog": "products",
+    "extras": "options",
+    "staff_screen": "Packing",
+    "staff_team": "packing team",
+    "preparing": "Packing",
+    "sales": "Grocery sales",
+    "tagline": "Order your groceries by chat"
+  },
+  "eta_options": [
+    15,
+    30,
+    45,
+    60
+  ],
+  "order_types": [
+    {
+      "id": "takeaway",
+      "label": "Pickup from store",
+      "ready_msg": "is packed. Please collect it from the store"
+    },
+    {
+      "id": "delivery",
+      "label": "Home delivery",
+      "ready_msg": "is on its way to you"
+    }
+  ],
+  "delivery": {
+    "_note": "Dummy distances from the store. Within free_km delivery is free.",
+    "free_km": 3,
+    "base_charge": 80,
+    "per_km": 25,
+    "max_km": 10,
+    "areas": [
+      {
+        "name": "Gulberg",
+        "km": 1
+      },
+      {
+        "name": "Shadman",
+        "km": 4
+      },
+      {
+        "name": "Model Town",
+        "km": 5
+      },
+      {
+        "name": "Cantt",
+        "km": 6
+      },
+      {
+        "name": "DHA",
+        "km": 8
+      },
+      {
+        "name": "Bahria Town",
+        "km": 22
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "g_bananas",
+      "name": "Bananas",
+      "category": "Fruits",
+      "unit": "dozen",
+      "stock": 20,
+      "extras": [],
+      "price": 220
+    },
+    {
+      "id": "g_apples",
+      "name": "Apples",
+      "category": "Fruits",
+      "unit": "kg",
+      "stock": 25,
+      "extras": [],
+      "price": 420,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Kala Kulu",
+          "Golden",
+          "Gala"
+        ]
+      },
+      "qty_options": [
+        0.5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "g_kinnow",
+      "name": "Kinnow",
+      "category": "Fruits",
+      "unit": "dozen",
+      "stock": 20,
+      "extras": [],
+      "price": 380
+    },
+    {
+      "id": "g_mangoes",
+      "name": "Mangoes",
+      "category": "Fruits",
+      "unit": "kg",
+      "stock": 0,
+      "extras": [],
+      "price": 350,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Chaunsa",
+          "Sindhri",
+          "Anwar Ratol"
+        ]
+      },
+      "note": "Seasonal."
+    },
+    {
+      "id": "g_grapes",
+      "name": "Grapes",
+      "category": "Fruits",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 550,
+      "qty_options": [
+        0.5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "g_guava",
+      "name": "Guava",
+      "category": "Fruits",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 250,
+      "qty_options": [
+        0.5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "g_pomegranate",
+      "name": "Pomegranate",
+      "category": "Fruits",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 600,
+      "qty_options": [
+        0.5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "g_lemons",
+      "name": "Lemons",
+      "category": "Fruits",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 400,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "g_potatoes",
+      "name": "Potatoes",
+      "category": "Vegetables",
+      "unit": "kg",
+      "stock": 60,
+      "extras": [],
+      "price": 120,
+      "qty_options": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "g_onions",
+      "name": "Onions",
+      "category": "Vegetables",
+      "unit": "kg",
+      "stock": 60,
+      "extras": [],
+      "price": 160,
+      "qty_options": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "g_tomatoes",
+      "name": "Tomatoes",
+      "category": "Vegetables",
+      "unit": "kg",
+      "stock": 40,
+      "extras": [],
+      "price": 200,
+      "qty_options": [
+        0.5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "g_ginger",
+      "name": "Ginger",
+      "category": "Vegetables",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 600,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "g_garlic",
+      "name": "Garlic",
+      "category": "Vegetables",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 550,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "g_green_chillies",
+      "name": "Green chillies",
+      "category": "Vegetables",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 300,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "g_carrots",
+      "name": "Carrots",
+      "category": "Vegetables",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [],
+      "price": 140,
+      "qty_options": [
+        0.5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "g_cucumbers",
+      "name": "Cucumbers",
+      "category": "Vegetables",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [],
+      "price": 160,
+      "qty_options": [
+        0.5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "g_bhindi_okra",
+      "name": "Bhindi (okra)",
+      "category": "Vegetables",
+      "unit": "kg",
+      "stock": 12,
+      "extras": [],
+      "price": 280,
+      "qty_options": [
+        0.5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "g_capsicum",
+      "name": "Capsicum",
+      "category": "Vegetables",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 350,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "g_cauliflower",
+      "name": "Cauliflower",
+      "category": "Vegetables",
+      "unit": "piece",
+      "stock": 15,
+      "extras": [],
+      "price": 150
+    },
+    {
+      "id": "g_spinach_palak",
+      "name": "Spinach (palak)",
+      "category": "Vegetables",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [],
+      "price": 60,
+      "note": "One bunch."
+    },
+    {
+      "id": "g_coriander_mint",
+      "name": "Coriander & mint",
+      "category": "Vegetables",
+      "unit": "piece",
+      "stock": 30,
+      "extras": [],
+      "price": 50,
+      "choice": {
+        "title": "Herb",
+        "options": [
+          "Coriander",
+          "Mint",
+          "Both"
+        ]
+      },
+      "note": "One bunch."
+    },
+    {
+      "id": "g_fresh_milk",
+      "name": "Fresh milk",
+      "category": "Dairy & eggs",
+      "unit": "litre",
+      "stock": 40,
+      "extras": [],
+      "price": 220
+    },
+    {
+      "id": "g_packaged_milk",
+      "name": "Packaged milk",
+      "category": "Dairy & eggs",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "250_ml",
+          "name": "250 ml",
+          "price": 90
+        },
+        {
+          "id": "1_litre",
+          "name": "1 litre",
+          "price": 300
+        },
+        {
+          "id": "1_5_litre",
+          "name": "1.5 litre",
+          "price": 440
+        }
+      ],
+      "price": 90
+    },
+    {
+      "id": "g_yogurt_dahi",
+      "name": "Yogurt (dahi)",
+      "category": "Dairy & eggs",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [],
+      "price": 280,
+      "qty_options": [
+        0.5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "g_butter",
+      "name": "Butter",
+      "category": "Dairy & eggs",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "100_g",
+          "name": "100 g",
+          "price": 250
+        },
+        {
+          "id": "200_g",
+          "name": "200 g",
+          "price": 480
+        }
+      ],
+      "price": 250
+    },
+    {
+      "id": "g_cheese_slices",
+      "name": "Cheese slices",
+      "category": "Dairy & eggs",
+      "unit": "pack",
+      "stock": 10,
+      "extras": [],
+      "price": 650,
+      "note": "10 slices."
+    },
+    {
+      "id": "g_cream",
+      "name": "Cream",
+      "category": "Dairy & eggs",
+      "unit": "pack",
+      "stock": 10,
+      "extras": [],
+      "price": 300,
+      "note": "200 ml."
+    },
+    {
+      "id": "g_eggs",
+      "name": "Eggs",
+      "category": "Dairy & eggs",
+      "unit": "dozen",
+      "stock": 30,
+      "extras": [],
+      "price": 420
+    },
+    {
+      "id": "g_bread",
+      "name": "Bread",
+      "category": "Bakery",
+      "unit": "pack",
+      "stock": 20,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "small",
+          "name": "Small",
+          "price": 150
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 220
+        }
+      ],
+      "price": 150,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "White",
+          "Brown",
+          "Milky"
+        ]
+      }
+    },
+    {
+      "id": "g_rusks",
+      "name": "Rusks",
+      "category": "Bakery",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "price": 280
+    },
+    {
+      "id": "g_frozen_parathas",
+      "name": "Frozen parathas",
+      "category": "Bakery",
+      "unit": "pack",
+      "stock": 12,
+      "extras": [],
+      "price": 550,
+      "note": "Pack of 5."
+    },
+    {
+      "id": "g_bun_rolls",
+      "name": "Bun & rolls",
+      "category": "Bakery",
+      "unit": "pack",
+      "stock": 10,
+      "extras": [],
+      "price": 180,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Burger buns",
+          "Hot dog rolls"
+        ]
+      }
+    },
+    {
+      "id": "g_atta",
+      "name": "Atta",
+      "category": "Atta, rice & daal",
+      "unit": "pack",
+      "stock": 20,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "5_kg",
+          "name": "5 kg",
+          "price": 700
+        },
+        {
+          "id": "10_kg",
+          "name": "10 kg",
+          "price": 1350
+        },
+        {
+          "id": "20_kg",
+          "name": "20 kg",
+          "price": 2650
+        }
+      ],
+      "price": 700,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Fine",
+          "Chakki"
+        ]
+      }
+    },
+    {
+      "id": "g_basmati_rice",
+      "name": "Basmati rice",
+      "category": "Atta, rice & daal",
+      "unit": "kg",
+      "stock": 40,
+      "extras": [],
+      "price": 380,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Super kernel",
+          "Sella",
+          "Broken (tota)"
+        ]
+      },
+      "qty_options": [
+        1,
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "id": "g_sugar",
+      "name": "Sugar",
+      "category": "Atta, rice & daal",
+      "unit": "kg",
+      "stock": 40,
+      "extras": [],
+      "price": 165,
+      "qty_options": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "g_daal_chana",
+      "name": "Daal chana",
+      "category": "Atta, rice & daal",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [],
+      "price": 320,
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "g_daal_masoor",
+      "name": "Daal masoor",
+      "category": "Atta, rice & daal",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [],
+      "price": 380,
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "g_daal_mash",
+      "name": "Daal mash",
+      "category": "Atta, rice & daal",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 520,
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "g_daal_moong",
+      "name": "Daal moong",
+      "category": "Atta, rice & daal",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 400,
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "g_white_chickpeas_kabuli_chana",
+      "name": "White chickpeas (kabuli chana)",
+      "category": "Atta, rice & daal",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 420,
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "g_besan",
+      "name": "Besan",
+      "category": "Atta, rice & daal",
+      "unit": "kg",
+      "stock": 3,
+      "extras": [],
+      "price": 300,
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "g_cooking_oil",
+      "name": "Cooking oil",
+      "category": "Oil & ghee",
+      "unit": "piece",
+      "stock": 25,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "1_litre_pouch",
+          "name": "1 litre pouch",
+          "price": 560
+        },
+        {
+          "id": "3_litre_bottle",
+          "name": "3 litre bottle",
+          "price": 1650
+        },
+        {
+          "id": "5_litre_tin",
+          "name": "5 litre tin",
+          "price": 2700
+        }
+      ],
+      "price": 560
+    },
+    {
+      "id": "g_banaspati_ghee",
+      "name": "Banaspati ghee",
+      "category": "Oil & ghee",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "1_kg_pack",
+          "name": "1 kg pack",
+          "price": 560
+        },
+        {
+          "id": "5_kg_tin",
+          "name": "5 kg tin",
+          "price": 2750
+        }
+      ],
+      "price": 560
+    },
+    {
+      "id": "g_desi_ghee",
+      "name": "Desi ghee",
+      "category": "Oil & ghee",
+      "unit": "kg",
+      "stock": 5,
+      "extras": [],
+      "price": 2600,
+      "qty_options": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "g_salt",
+      "name": "Salt",
+      "category": "Spices",
+      "unit": "pack",
+      "stock": 30,
+      "extras": [],
+      "price": 60,
+      "note": "800 g."
+    },
+    {
+      "id": "g_red_chilli_powder",
+      "name": "Red chilli powder",
+      "category": "Spices",
+      "unit": "pack",
+      "stock": 20,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "200_g",
+          "name": "200 g",
+          "price": 260
+        },
+        {
+          "id": "500_g",
+          "name": "500 g",
+          "price": 600
+        }
+      ],
+      "price": 260
+    },
+    {
+      "id": "g_haldi_powder",
+      "name": "Haldi powder",
+      "category": "Spices",
+      "unit": "pack",
+      "stock": 20,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "200_g",
+          "name": "200 g",
+          "price": 180
+        },
+        {
+          "id": "500_g",
+          "name": "500 g",
+          "price": 420
+        }
+      ],
+      "price": 180
+    },
+    {
+      "id": "g_garam_masala",
+      "name": "Garam masala",
+      "category": "Spices",
+      "unit": "pack",
+      "stock": 20,
+      "extras": [],
+      "price": 220,
+      "note": "100 g."
+    },
+    {
+      "id": "g_masala_mix",
+      "name": "Masala mix",
+      "category": "Spices",
+      "unit": "pack",
+      "stock": 30,
+      "extras": [],
+      "price": 130,
+      "choice": {
+        "title": "Recipe",
+        "options": [
+          "Biryani",
+          "Karahi",
+          "Nihari",
+          "Tikka",
+          "Qorma"
+        ]
+      }
+    },
+    {
+      "id": "g_tea_leaves",
+      "name": "Tea leaves",
+      "category": "Tea & breakfast",
+      "unit": "pack",
+      "stock": 25,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "190_g",
+          "name": "190 g",
+          "price": 420
+        },
+        {
+          "id": "475_g",
+          "name": "475 g",
+          "price": 1000
+        },
+        {
+          "id": "950_g",
+          "name": "950 g",
+          "price": 1950
+        }
+      ],
+      "price": 420
+    },
+    {
+      "id": "g_tea_bags",
+      "name": "Tea bags",
+      "category": "Tea & breakfast",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "price": 450,
+      "note": "Box of 50."
+    },
+    {
+      "id": "g_coffee",
+      "name": "Coffee",
+      "category": "Tea & breakfast",
+      "unit": "piece",
+      "stock": 8,
+      "extras": [],
+      "price": 950,
+      "note": "100 g jar."
+    },
+    {
+      "id": "g_jam",
+      "name": "Jam",
+      "category": "Tea & breakfast",
+      "unit": "piece",
+      "stock": 10,
+      "extras": [],
+      "price": 420,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Mixed fruit",
+          "Strawberry",
+          "Apricot"
+        ]
+      }
+    },
+    {
+      "id": "g_honey",
+      "name": "Honey",
+      "category": "Tea & breakfast",
+      "unit": "piece",
+      "stock": 8,
+      "extras": [],
+      "price": 900,
+      "note": "500 g."
+    },
+    {
+      "id": "g_cornflakes",
+      "name": "Cornflakes",
+      "category": "Tea & breakfast",
+      "unit": "pack",
+      "stock": 10,
+      "extras": [],
+      "price": 750
+    },
+    {
+      "id": "g_soft_drink_1_5_litre",
+      "name": "Soft drink 1.5 litre",
+      "category": "Snacks & drinks",
+      "unit": "piece",
+      "stock": 30,
+      "extras": [],
+      "price": 180,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Cola",
+          "Lemon-lime",
+          "Orange"
+        ]
+      }
+    },
+    {
+      "id": "g_mineral_water",
+      "name": "Mineral water",
+      "category": "Snacks & drinks",
+      "unit": "piece",
+      "stock": 50,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "500_ml",
+          "name": "500 ml",
+          "price": 60
+        },
+        {
+          "id": "1_5_litre",
+          "name": "1.5 litre",
+          "price": 110
+        },
+        {
+          "id": "6_x_1_5_litre",
+          "name": "6 x 1.5 litre",
+          "price": 620
+        }
+      ],
+      "price": 60
+    },
+    {
+      "id": "g_juice_1_litre",
+      "name": "Juice 1 litre",
+      "category": "Snacks & drinks",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [],
+      "price": 300,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Mango",
+          "Apple",
+          "Orange"
+        ]
+      }
+    },
+    {
+      "id": "g_chips",
+      "name": "Chips",
+      "category": "Snacks & drinks",
+      "unit": "pack",
+      "stock": 0,
+      "extras": [],
+      "price": 100
+    },
+    {
+      "id": "g_biscuits",
+      "name": "Biscuits",
+      "category": "Snacks & drinks",
+      "unit": "pack",
+      "stock": 25,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "snack_pack",
+          "name": "Snack pack",
+          "price": 50
+        },
+        {
+          "id": "family_pack",
+          "name": "Family pack",
+          "price": 260
+        }
+      ],
+      "price": 50
+    },
+    {
+      "id": "g_nimko",
+      "name": "Nimko",
+      "category": "Snacks & drinks",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 800,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "g_washing_powder",
+      "name": "Washing powder",
+      "category": "Household",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "1_kg",
+          "name": "1 kg",
+          "price": 550
+        },
+        {
+          "id": "2_kg",
+          "name": "2 kg",
+          "price": 1050
+        }
+      ],
+      "price": 550
+    },
+    {
+      "id": "g_dishwash_liquid",
+      "name": "Dishwash liquid",
+      "category": "Household",
+      "unit": "piece",
+      "stock": 15,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "500_ml",
+          "name": "500 ml",
+          "price": 320
+        },
+        {
+          "id": "1_litre",
+          "name": "1 litre",
+          "price": 590
+        }
+      ],
+      "price": 320
+    },
+    {
+      "id": "g_bath_soap",
+      "name": "Bath soap",
+      "category": "Household",
+      "unit": "pack",
+      "stock": 20,
+      "extras": [],
+      "price": 420,
+      "note": "Pack of 3."
+    },
+    {
+      "id": "g_shampoo",
+      "name": "Shampoo",
+      "category": "Household",
+      "unit": "piece",
+      "stock": 12,
+      "extras": [],
+      "price": 650,
+      "note": "360 ml."
+    },
+    {
+      "id": "g_toothpaste",
+      "name": "Toothpaste",
+      "category": "Household",
+      "unit": "piece",
+      "stock": 15,
+      "extras": [],
+      "price": 320
+    },
+    {
+      "id": "g_tissue_rolls",
+      "name": "Tissue rolls",
+      "category": "Household",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "price": 480,
+      "note": "Pack of 4."
+    },
+    {
+      "id": "g_garbage_bags",
+      "name": "Garbage bags",
+      "category": "Household",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "price": 250,
+      "choice": {
+        "title": "Size",
+        "options": [
+          "Medium",
+          "Large"
+        ]
+      }
+    }
+  ],
+  "theme": "theme-forest"
+}

@@ -1,0 +1,1040 @@
+{
+  "_owner": "Member 10 (Testing + data). Dummy data for the demo.",
+  "type": "restaurant",
+  "title": "Restaurant",
+  "description": "Burgers, pizza, pasta, steaks, wraps, fried chicken and desserts. Dine-in, takeaway or delivery. Kitchen gives the time.",
+  "name": "Servio Restaurant",
+  "labels": {
+    "catalog": "menu",
+    "extras": "extras",
+    "staff_screen": "Kitchen",
+    "staff_team": "kitchen",
+    "preparing": "Cooking",
+    "sales": "Food sales",
+    "tagline": "Order your food by chat"
+  },
+  "eta_options": [
+    10,
+    15,
+    20,
+    30
+  ],
+  "order_types": [
+    {
+      "id": "dine-in",
+      "label": "Dine-in",
+      "ready_msg": "is coming to your table"
+    },
+    {
+      "id": "takeaway",
+      "label": "Takeaway",
+      "ready_msg": "is ready. Please collect it from the counter"
+    },
+    {
+      "id": "delivery",
+      "label": "Delivery",
+      "ready_msg": "is on its way to you"
+    }
+  ],
+  "delivery": {
+    "_note": "Dummy distances from the restaurant (Gulberg). Within free_km delivery is free. After that: base_charge + per_km for every extra km. Over max_km: no delivery.",
+    "free_km": 3,
+    "base_charge": 100,
+    "per_km": 30,
+    "max_km": 10,
+    "areas": [
+      {
+        "name": "Gulberg",
+        "km": 1
+      },
+      {
+        "name": "Garden Town",
+        "km": 3
+      },
+      {
+        "name": "Shadman",
+        "km": 4
+      },
+      {
+        "name": "Model Town",
+        "km": 5
+      },
+      {
+        "name": "Cantt",
+        "km": 6
+      },
+      {
+        "name": "DHA",
+        "km": 8
+      },
+      {
+        "name": "Johar Town",
+        "km": 9
+      },
+      {
+        "name": "Wapda Town",
+        "km": 13
+      },
+      {
+        "name": "Bahria Town",
+        "km": 22
+      }
+    ]
+  },
+  "theme": "theme-navy",
+  "items": [
+    {
+      "id": "chicken_crisper",
+      "name": "Chicken Crisper (4 pcs)",
+      "category": "Appetizers",
+      "price": 600,
+      "note": "Served with fries and dip sauce",
+      "stock": 30,
+      "extras": [
+        {
+          "id": "dip",
+          "name": "Dip sauce",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "bbq_wings",
+      "name": "BBQ Wings (6 pcs)",
+      "category": "Appetizers",
+      "price": 600,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "dip",
+          "name": "Dip sauce",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "honey_wings",
+      "name": "Honey Glazed Wings (6 pcs)",
+      "category": "Appetizers",
+      "price": 600,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "dip",
+          "name": "Dip sauce",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "loaded_fries",
+      "name": "Loaded Fries",
+      "category": "Fries",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 570
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 950
+        }
+      ],
+      "price": 570,
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "fries",
+      "name": "Fries",
+      "category": "Fries",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 200
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 380
+        }
+      ],
+      "price": 200,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "dip",
+          "name": "Dip sauce",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "chicken_steak",
+      "name": "Chicken Steak",
+      "category": "Steak & Stuff",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 1290
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 1590
+        }
+      ],
+      "price": 1290,
+      "note": "Served with veggies, fries and creamy mushroom sauce",
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "stuff_chicken",
+      "name": "Stuff Chicken",
+      "category": "Steak & Stuff",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 1290
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 1790
+        }
+      ],
+      "price": 1290,
+      "note": "Served with veggies, fries and creamy mushroom sauce",
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "cheesy_pasta",
+      "name": "Baked Chicken Cheesy Pasta",
+      "category": "Pasta",
+      "price": 1090,
+      "note": "Oven baked with herbs, cheese, chicken and special sauce",
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "fettuccine",
+      "name": "Fettuccine Alfredo",
+      "category": "Pasta",
+      "price": 1090,
+      "note": "Cooked in special creamy sauce with herbs and chicken",
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "deep_dish",
+      "name": "Deep Dish Pizza",
+      "category": "Pizza",
+      "sizes": [
+        {
+          "id": "small",
+          "name": "Small",
+          "price": 800
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 1580
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 2000
+        }
+      ],
+      "price": 800,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "JJ Special",
+          "Ranch",
+          "Mughlai",
+          "Chicken Peri Peri",
+          "Supreme Pepperoni"
+        ]
+      },
+      "note": "Thick crust with layers of cheese, meat and vegetables",
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "crown_crust",
+      "name": "Crown Crust Pizza",
+      "category": "Pizza",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 1550
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 2050
+        }
+      ],
+      "price": 1550,
+      "note": "Mughlai chicken tikka, capsicum, onions, black olives and creamy sauce",
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "stuff_crust",
+      "name": "Stuff Crust Pizza",
+      "category": "Pizza",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 1800
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 2450
+        },
+        {
+          "id": "xl",
+          "name": "XL",
+          "price": 3550
+        }
+      ],
+      "price": 1800,
+      "choice": {
+        "title": "Crust",
+        "options": [
+          "Kabab stuff",
+          "Cheese stuff"
+        ]
+      },
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "healthy_treat",
+      "name": "Healthy Treat Pizza",
+      "category": "Pizza",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 1550
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 2050
+        }
+      ],
+      "price": 1550,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "JJ Special",
+          "Chicken Extreme"
+        ]
+      },
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "healthy_lover",
+      "name": "Healthy Lover Pizza",
+      "category": "Pizza",
+      "sizes": [
+        {
+          "id": "small",
+          "name": "Small",
+          "price": 650
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 1350
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 1850
+        }
+      ],
+      "price": 650,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Chicken Lover",
+          "Beef Lover",
+          "Cheese Lover",
+          "Lasania Lover"
+        ]
+      },
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "healthy_sooper",
+      "name": "Healthy Sooper Pizza",
+      "category": "Pizza",
+      "sizes": [
+        {
+          "id": "small",
+          "name": "Small",
+          "price": 650
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 1350
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 1850
+        }
+      ],
+      "price": 650,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Chicken Tikka",
+          "Mughlai Tikka",
+          "Chicken Supreme",
+          "Chicken Peri Peri",
+          "Chicken Pepperoni",
+          "Chicken Fajita"
+        ]
+      },
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "cheesy_lava",
+      "name": "Cheesy Lava Burger",
+      "category": "Beef Burgers",
+      "price": 1150,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "beef_patty",
+          "name": "Extra beef patty",
+          "price": 300
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese slice",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "smoke_house",
+      "name": "Smoke House",
+      "category": "Beef Burgers",
+      "sizes": [
+        {
+          "id": "100_gm",
+          "name": "100 gm",
+          "price": 730
+        },
+        {
+          "id": "150_gm",
+          "name": "150 gm",
+          "price": 930
+        }
+      ],
+      "price": 730,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "beef_patty",
+          "name": "Extra beef patty",
+          "price": 300
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese slice",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "american_cheese",
+      "name": "American Cheese",
+      "category": "Beef Burgers",
+      "sizes": [
+        {
+          "id": "100_gm",
+          "name": "100 gm",
+          "price": 730
+        },
+        {
+          "id": "150_gm",
+          "name": "150 gm",
+          "price": 930
+        }
+      ],
+      "price": 730,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "beef_patty",
+          "name": "Extra beef patty",
+          "price": 300
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese slice",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "mama_mia",
+      "name": "The Mama Mia",
+      "category": "Beef Burgers",
+      "sizes": [
+        {
+          "id": "100_gm",
+          "name": "100 gm",
+          "price": 730
+        },
+        {
+          "id": "150_gm",
+          "name": "150 gm",
+          "price": 930
+        }
+      ],
+      "price": 730,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "beef_patty",
+          "name": "Extra beef patty",
+          "price": 300
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese slice",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "mr_zinger",
+      "name": "Mr Zinger",
+      "category": "Zinger Burgers",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 660
+        },
+        {
+          "id": "combo",
+          "name": "Combo",
+          "price": 960
+        }
+      ],
+      "price": 660,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "cheese",
+          "name": "Cheese slice",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "mighty_zinger",
+      "name": "Mighty Zinger",
+      "category": "Zinger Burgers",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 880
+        },
+        {
+          "id": "combo",
+          "name": "Combo",
+          "price": 1180
+        }
+      ],
+      "price": 880,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "cheese",
+          "name": "Cheese slice",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "bigg_zinger",
+      "name": "Bigg Zinger",
+      "category": "Zinger Burgers",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 880
+        },
+        {
+          "id": "combo",
+          "name": "Combo",
+          "price": 1180
+        }
+      ],
+      "price": 880,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "cheese",
+          "name": "Cheese slice",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "texas_bbq",
+      "name": "Texas BBQ",
+      "category": "Chicken Burgers",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 590
+        },
+        {
+          "id": "combo",
+          "name": "Combo",
+          "price": 890
+        }
+      ],
+      "price": 590,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "cheese",
+          "name": "Cheese slice",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "chicken_jac",
+      "name": "Chicken Jac",
+      "category": "Chicken Burgers",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 370
+        },
+        {
+          "id": "combo",
+          "name": "Combo",
+          "price": 670
+        }
+      ],
+      "price": 370,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "cheese",
+          "name": "Cheese slice",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "crunch_crispy",
+      "name": "Crunch n Crispy",
+      "category": "Chicken Burgers",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 590
+        },
+        {
+          "id": "combo",
+          "name": "Combo",
+          "price": 890
+        }
+      ],
+      "price": 590,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "cheese",
+          "name": "Cheese slice",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "broast",
+      "name": "Spicy Chicken Broast",
+      "category": "Broast & Fried Chicken",
+      "sizes": [
+        {
+          "id": "quarter",
+          "name": "Quarter",
+          "price": 930
+        },
+        {
+          "id": "half",
+          "name": "Half",
+          "price": 1550
+        },
+        {
+          "id": "full",
+          "name": "Full",
+          "price": 2850
+        }
+      ],
+      "price": 930,
+      "note": "Injected. Served with fries and bun",
+      "stock": 30,
+      "extras": [
+        {
+          "id": "dip",
+          "name": "Dip sauce",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "fried_chicken",
+      "name": "Fried Chicken",
+      "category": "Broast & Fried Chicken",
+      "sizes": [
+        {
+          "id": "single_piece",
+          "name": "Single piece",
+          "price": 320
+        },
+        {
+          "id": "3_pc_box",
+          "name": "3 pc box",
+          "price": 740
+        },
+        {
+          "id": "9_pc_box",
+          "name": "9 pc box",
+          "price": 2090
+        }
+      ],
+      "price": 320,
+      "stock": 30,
+      "extras": [
+        {
+          "id": "dip",
+          "name": "Dip sauce",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "tortilla_wrap",
+      "name": "Tortilla Wrap",
+      "category": "Wraps",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 760
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 1060
+        }
+      ],
+      "price": 760,
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "grilled_wrap",
+      "name": "Grilled Wrap",
+      "category": "Wraps",
+      "price": 880,
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "behari_roll",
+      "name": "Behari Spin Roll (4 pcs)",
+      "category": "Rolls & Sandwiches",
+      "price": 730,
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "arabic_roll",
+      "name": "Arabic Spin Roll (4 pcs)",
+      "category": "Rolls & Sandwiches",
+      "price": 730,
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "roll_platter",
+      "name": "Classic Roll Platter",
+      "category": "Rolls & Sandwiches",
+      "price": 1420,
+      "note": "4 Behari + 4 Arabic rolls",
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "grill_sandwich",
+      "name": "Grill Chicken Sandwich",
+      "category": "Rolls & Sandwiches",
+      "sizes": [
+        {
+          "id": "single_fillet",
+          "name": "Single fillet",
+          "price": 850
+        },
+        {
+          "id": "double_fillet",
+          "name": "Double fillet",
+          "price": 1000
+        }
+      ],
+      "price": 850,
+      "note": "With fries",
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "club_sandwich",
+      "name": "Club Sandwich",
+      "category": "Rolls & Sandwiches",
+      "sizes": [
+        {
+          "id": "single_fillet",
+          "name": "Single fillet",
+          "price": 800
+        },
+        {
+          "id": "double_fillet",
+          "name": "Double fillet",
+          "price": 1030
+        }
+      ],
+      "price": 800,
+      "note": "With fries",
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "nuggets_meal",
+      "name": "Chicken Nuggets Meal",
+      "category": "Rolls & Sandwiches",
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 790
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 1090
+        }
+      ],
+      "price": 790,
+      "note": "Nuggets with bun, fries and drink",
+      "stock": 30,
+      "extras": [
+        {
+          "id": "dip",
+          "name": "Dip sauce",
+          "price": 100
+        }
+      ],
+      "unit": "piece"
+    },
+    {
+      "id": "molten_lava",
+      "name": "Molten Lava (with ice cream)",
+      "category": "Desserts",
+      "price": 750,
+      "stock": 0,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "hot_brownie",
+      "name": "Hot Brownie",
+      "category": "Desserts",
+      "price": 700,
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "mocktail",
+      "name": "Mocktail",
+      "category": "Drinks",
+      "price": 650,
+      "choice": {
+        "title": "Mocktail",
+        "options": [
+          "Blue Lagoon",
+          "Peach Lemonade"
+        ]
+      },
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "mint_margarita",
+      "name": "Mint Margarita",
+      "category": "Drinks",
+      "price": 400,
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "blueberry_margarita",
+      "name": "Blue Berry Margarita",
+      "category": "Drinks",
+      "price": 500,
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "soft_drink",
+      "name": "Soft Drink",
+      "category": "Drinks",
+      "sizes": [
+        {
+          "id": "300_ml",
+          "name": "300 ml",
+          "price": 100
+        },
+        {
+          "id": "15_litre",
+          "name": "1.5 litre",
+          "price": 260
+        }
+      ],
+      "price": 100,
+      "stock": 80,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "fresh_lime",
+      "name": "Fresh Lime",
+      "category": "Drinks",
+      "price": 300,
+      "stock": 30,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "water",
+      "name": "Mineral Water (500 ml)",
+      "category": "Drinks",
+      "price": 100,
+      "stock": 80,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "dip_sauce",
+      "name": "Dip Sauce",
+      "category": "Add-ons",
+      "price": 100,
+      "choice": {
+        "title": "Sauce",
+        "options": [
+          "Mughlai",
+          "Garlic",
+          "Atomic",
+          "Ranch",
+          "Chipotle",
+          "Honey Mustard",
+          "Peri Peri"
+        ]
+      },
+      "stock": 100,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "cheese_slice",
+      "name": "Cheese Slice",
+      "category": "Add-ons",
+      "price": 100,
+      "stock": 100,
+      "extras": [],
+      "unit": "piece"
+    },
+    {
+      "id": "burger_bun",
+      "name": "Burger Bun",
+      "category": "Add-ons",
+      "price": 75,
+      "stock": 100,
+      "extras": [],
+      "unit": "piece"
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "_owner": "Member 10 (Testing + data). Dummy rates for the demo (most prices are per kg).",
+  "type": "meat_shop",
+  "title": "Meat shop",
+  "description": "Chicken, mutton, beef, fish and ready-to-cook items. Sold by kg, pack or dozen, with cut options like boneless, qeema or karahi cut.",
+  "name": "Servio Meat Shop",
+  "labels": {
+    "catalog": "products",
+    "extras": "options",
+    "staff_screen": "Cutting counter",
+    "staff_team": "cutting counter",
+    "preparing": "Cutting & packing",
+    "sales": "Meat sales",
+    "tagline": "Order fresh meat by chat"
+  },
+  "eta_options": [
+    15,
+    20,
+    30,
+    45
+  ],
+  "order_types": [
+    {
+      "id": "takeaway",
+      "label": "Pickup from shop",
+      "ready_msg": "is cut and packed. Please collect it from the shop"
+    },
+    {
+      "id": "delivery",
+      "label": "Home delivery",
+      "ready_msg": "is on its way to you"
+    }
+  ],
+  "delivery": {
+    "_note": "Dummy distances from the shop. Within free_km delivery is free. After that: base_charge + per_km for every extra km.",
+    "free_km": 2,
+    "base_charge": 100,
+    "per_km": 30,
+    "max_km": 8,
+    "areas": [
+      {
+        "name": "Gulberg",
+        "km": 1
+      },
+      {
+        "name": "Garden Town",
+        "km": 3
+      },
+      {
+        "name": "Model Town",
+        "km": 5
+      },
+      {
+        "name": "DHA",
+        "km": 8
+      },
+      {
+        "name": "Johar Town",
+        "km": 9
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "m_whole_chicken",
+      "name": "Whole chicken",
+      "category": "Chicken",
+      "unit": "kg",
+      "stock": 40,
+      "extras": [
+        {
+          "id": "skinless",
+          "name": "Skinless",
+          "price": 0
+        },
+        {
+          "id": "clean_wash",
+          "name": "Clean & wash",
+          "price": 0
+        }
+      ],
+      "price": 820,
+      "choice": {
+        "title": "Cut size",
+        "options": [
+          "Karahi cut",
+          "Handi cut",
+          "Biryani cut",
+          "Whole"
+        ]
+      }
+    },
+    {
+      "id": "m_chicken_breast_boneless",
+      "name": "Chicken breast (boneless)",
+      "category": "Chicken",
+      "unit": "kg",
+      "stock": 25,
+      "extras": [
+        {
+          "id": "cubes_for_tikka",
+          "name": "Cubes for tikka",
+          "price": 0
+        },
+        {
+          "id": "thin_fillets",
+          "name": "Thin fillets",
+          "price": 0
+        }
+      ],
+      "price": 1250
+    },
+    {
+      "id": "m_chicken_leg_pieces",
+      "name": "Chicken leg pieces",
+      "category": "Chicken",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [
+        {
+          "id": "skinless",
+          "name": "Skinless",
+          "price": 0
+        }
+      ],
+      "price": 880
+    },
+    {
+      "id": "m_chicken_thigh_boneless",
+      "name": "Chicken thigh (boneless)",
+      "category": "Chicken",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 1150
+    },
+    {
+      "id": "m_chicken_wings",
+      "name": "Chicken wings",
+      "category": "Chicken",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 650
+    },
+    {
+      "id": "m_chicken_drumsticks",
+      "name": "Chicken drumsticks",
+      "category": "Chicken",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 900
+    },
+    {
+      "id": "m_chicken_qeema",
+      "name": "Chicken qeema",
+      "category": "Chicken",
+      "unit": "kg",
+      "stock": 12,
+      "extras": [],
+      "price": 1200
+    },
+    {
+      "id": "m_whole_desi_chicken",
+      "name": "Whole desi chicken",
+      "category": "Chicken",
+      "unit": "kg",
+      "stock": 6,
+      "extras": [],
+      "price": 1600,
+      "choice": {
+        "title": "Cut size",
+        "options": [
+          "Karahi cut",
+          "Handi cut",
+          "Biryani cut",
+          "Whole"
+        ]
+      },
+      "note": "Free-range. Limited stock every day."
+    },
+    {
+      "id": "m_kaleji_pota_liver_gizzard",
+      "name": "Kaleji pota (liver & gizzard)",
+      "category": "Chicken",
+      "unit": "kg",
+      "stock": 8,
+      "extras": [],
+      "price": 550
+    },
+    {
+      "id": "m_mutton_with_bone",
+      "name": "Mutton with bone",
+      "category": "Mutton",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [
+        {
+          "id": "extra_fat_removed",
+          "name": "Extra fat removed",
+          "price": 0
+        }
+      ],
+      "price": 2400,
+      "choice": {
+        "title": "Cut size",
+        "options": [
+          "Karahi cut",
+          "Handi cut",
+          "Biryani cut",
+          "Whole"
+        ]
+      }
+    },
+    {
+      "id": "m_mutton_chops",
+      "name": "Mutton chops",
+      "category": "Mutton",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 2700
+    },
+    {
+      "id": "m_mutton_raan",
+      "name": "Mutton raan",
+      "category": "Mutton",
+      "unit": "kg",
+      "stock": 6,
+      "extras": [
+        {
+          "id": "scored_for_roast",
+          "name": "Scored for roast",
+          "price": 0
+        }
+      ],
+      "price": 2600
+    },
+    {
+      "id": "m_mutton_boneless",
+      "name": "Mutton boneless",
+      "category": "Mutton",
+      "unit": "kg",
+      "stock": 8,
+      "extras": [],
+      "price": 2900
+    },
+    {
+      "id": "m_mutton_qeema",
+      "name": "Mutton qeema",
+      "category": "Mutton",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 2500
+    },
+    {
+      "id": "m_mutton_kaleji",
+      "name": "Mutton kaleji",
+      "category": "Mutton",
+      "unit": "kg",
+      "stock": 5,
+      "extras": [],
+      "price": 1800
+    },
+    {
+      "id": "m_mutton_nalli_marrow_bones",
+      "name": "Mutton nalli (marrow bones)",
+      "category": "Mutton",
+      "unit": "kg",
+      "stock": 6,
+      "extras": [],
+      "price": 1500
+    },
+    {
+      "id": "m_mutton_paye",
+      "name": "Mutton paye",
+      "category": "Mutton",
+      "unit": "pack",
+      "stock": 8,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "set_of_4",
+          "name": "Set of 4",
+          "price": 1200
+        },
+        {
+          "id": "set_of_8",
+          "name": "Set of 8",
+          "price": 2300
+        }
+      ],
+      "price": 1200,
+      "note": "Cleaned and singed."
+    },
+    {
+      "id": "m_beef_with_bone",
+      "name": "Beef with bone",
+      "category": "Beef",
+      "unit": "kg",
+      "stock": 25,
+      "extras": [],
+      "price": 1400,
+      "choice": {
+        "title": "Cut size",
+        "options": [
+          "Karahi cut",
+          "Handi cut",
+          "Biryani cut",
+          "Whole"
+        ]
+      }
+    },
+    {
+      "id": "m_beef_boneless",
+      "name": "Beef boneless",
+      "category": "Beef",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [
+        {
+          "id": "cubes",
+          "name": "Cubes",
+          "price": 0
+        },
+        {
+          "id": "make_qeema",
+          "name": "Make qeema",
+          "price": 50
+        }
+      ],
+      "price": 1700
+    },
+    {
+      "id": "m_beef_undercut_tenderloin",
+      "name": "Beef undercut (tenderloin)",
+      "category": "Beef",
+      "unit": "kg",
+      "stock": 6,
+      "extras": [
+        {
+          "id": "steak_slices",
+          "name": "Steak slices",
+          "price": 0
+        },
+        {
+          "id": "bihari_kabab_slices",
+          "name": "Bihari kabab slices",
+          "price": 100
+        }
+      ],
+      "price": 2400
+    },
+    {
+      "id": "m_beef_qeema",
+      "name": "Beef qeema",
+      "category": "Beef",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [
+        {
+          "id": "double_mince",
+          "name": "Double mince",
+          "price": 30
+        }
+      ],
+      "price": 1500
+    },
+    {
+      "id": "m_beef_nihari_cut",
+      "name": "Beef nihari cut",
+      "category": "Beef",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 1550
+    },
+    {
+      "id": "m_beef_ribs_bones_for_yakhni",
+      "name": "Beef ribs & bones (for yakhni)",
+      "category": "Beef",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 700
+    },
+    {
+      "id": "m_beef_paye",
+      "name": "Beef paye",
+      "category": "Beef",
+      "unit": "pack",
+      "stock": 6,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "set_of_4",
+          "name": "Set of 4",
+          "price": 1600
+        },
+        {
+          "id": "set_of_8",
+          "name": "Set of 8",
+          "price": 3000
+        }
+      ],
+      "price": 1600
+    },
+    {
+      "id": "m_rohu_fish",
+      "name": "Rohu fish",
+      "category": "Fish & seafood",
+      "unit": "kg",
+      "stock": 12,
+      "extras": [
+        {
+          "id": "fillet",
+          "name": "Fillet",
+          "price": 150
+        },
+        {
+          "id": "fry_cut",
+          "name": "Fry cut",
+          "price": 0
+        },
+        {
+          "id": "curry_cut",
+          "name": "Curry cut",
+          "price": 0
+        }
+      ],
+      "price": 900
+    },
+    {
+      "id": "m_fish_fillet_boneless",
+      "name": "Fish fillet (boneless)",
+      "category": "Fish & seafood",
+      "unit": "kg",
+      "stock": 8,
+      "extras": [],
+      "price": 1600
+    },
+    {
+      "id": "m_pomfret",
+      "name": "Pomfret",
+      "category": "Fish & seafood",
+      "unit": "kg",
+      "stock": 4,
+      "extras": [],
+      "price": 2800
+    },
+    {
+      "id": "m_trout",
+      "name": "Trout",
+      "category": "Fish & seafood",
+      "unit": "kg",
+      "stock": 0,
+      "extras": [],
+      "price": 2200
+    },
+    {
+      "id": "m_prawns",
+      "name": "Prawns",
+      "category": "Fish & seafood",
+      "unit": "kg",
+      "stock": 6,
+      "extras": [
+        {
+          "id": "peeled_deveined",
+          "name": "Peeled & deveined",
+          "price": 300
+        }
+      ],
+      "sizes": [
+        {
+          "id": "medium",
+          "name": "Medium",
+          "price": 2200
+        },
+        {
+          "id": "jumbo",
+          "name": "Jumbo",
+          "price": 3200
+        }
+      ],
+      "price": 2200
+    },
+    {
+      "id": "m_marinated_chicken_boti",
+      "name": "Marinated chicken boti",
+      "category": "Ready to cook",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 1450,
+      "choice": {
+        "title": "Marinade",
+        "options": [
+          "Tikka",
+          "Malai",
+          "Achari"
+        ]
+      }
+    },
+    {
+      "id": "m_raw_seekh_kabab",
+      "name": "Raw seekh kabab",
+      "category": "Ready to cook",
+      "unit": "pack",
+      "stock": 12,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "6_pieces",
+          "name": "6 pieces",
+          "price": 750
+        },
+        {
+          "id": "12_pieces",
+          "name": "12 pieces",
+          "price": 1400
+        }
+      ],
+      "price": 750,
+      "choice": {
+        "title": "Meat",
+        "options": [
+          "Beef",
+          "Chicken",
+          "Mutton"
+        ]
+      }
+    },
+    {
+      "id": "m_raw_chapli_kabab",
+      "name": "Raw chapli kabab",
+      "category": "Ready to cook",
+      "unit": "pack",
+      "stock": 10,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "4_pieces",
+          "name": "4 pieces",
+          "price": 800
+        },
+        {
+          "id": "8_pieces",
+          "name": "8 pieces",
+          "price": 1500
+        }
+      ],
+      "price": 800
+    },
+    {
+      "id": "m_beef_burger_patties",
+      "name": "Beef burger patties",
+      "category": "Ready to cook",
+      "unit": "pack",
+      "stock": 10,
+      "extras": [],
+      "price": 950,
+      "note": "Pack of 6."
+    },
+    {
+      "id": "m_chicken_nuggets",
+      "name": "Chicken nuggets",
+      "category": "Ready to cook",
+      "unit": "pack",
+      "stock": 10,
+      "extras": [],
+      "price": 850,
+      "note": "1 kg frozen pack."
+    },
+    {
+      "id": "m_chicken_shami_kabab",
+      "name": "Chicken shami kabab",
+      "category": "Ready to cook",
+      "unit": "pack",
+      "stock": 8,
+      "extras": [],
+      "price": 900,
+      "note": "Pack of 12, frozen."
+    },
+    {
+      "id": "m_farm_eggs",
+      "name": "Farm eggs",
+      "category": "Eggs",
+      "unit": "dozen",
+      "stock": 30,
+      "extras": [],
+      "price": 420
+    },
+    {
+      "id": "m_desi_eggs",
+      "name": "Desi eggs",
+      "category": "Eggs",
+      "unit": "dozen",
+      "stock": 10,
+      "extras": [],
+      "price": 780
+    }
+  ],
+  "theme": "theme-wine"
+}

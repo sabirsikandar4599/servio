@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 6 (Frontend: kitchen screen) -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitchen | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="theme-brick">
+<header class="topbar">
+  <h1 class="biz-name">Servio</h1>
+  <nav id="staff-nav" class="tabs" aria-label="Staff pages"></nav>
+  <div class="userbar"><span id="user-name"></span><button id="logout" type="button">Log out</button></div>
+</header>
+
+<div class="low-stock" id="low-stock" role="status" hidden></div>
+<main class="kitchen">
+  <section class="lane new"><h2>New orders <span class="count" id="c-new">0</span></h2><div id="new"></div></section>
+  <section class="lane"><h2>Waiting for customer <span class="count" id="c-quoted">0</span></h2><div id="quoted"></div></section>
+  <section class="lane"><h2><span id="t-preparing">Cooking</span> <span class="count" id="c-confirmed">0</span></h2><div id="confirmed"></div></section>
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script src="/static/kitchen.js?v=21"></script>
+</body>
+</html>

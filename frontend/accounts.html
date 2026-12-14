@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 5 (Frontend: login + accounts). Manager: kitchen staff. Admin: saara staff. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accounts | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="theme-mustard">
+<header class="topbar">
+  <h1 class="biz-name">Servio</h1>
+  <nav id="staff-nav" class="tabs" aria-label="Staff pages"></nav>
+  <div class="userbar"><span id="user-name"></span><button id="logout" type="button">Log out</button></div>
+</header>
+
+<main class="report">
+  <div class="controls"><h2>Staff accounts</h2></div>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Name</th><th>Username</th><th>Role</th><th>Status</th><th>Added on</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <h3>Add a new account</h3>
+  <form class="staff-form" id="form" novalidate>
+    <input id="name" placeholder="Name, e.g. Bilal" aria-label="Name">
+    <input id="username" placeholder="Username or email, e.g. bilal" aria-label="Username" autocapitalize="none">
+    <input id="password" type="password" placeholder="Password (6+ characters)" aria-label="Password">
+    <select id="role" aria-label="Role"></select>
+    <button type="submit" class="primary-btn">Add account</button>
+  </form>
+  <p class="error" id="error" role="alert"></p>
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script src="/static/accounts.js?v=21"></script>
+</body>
+</html>

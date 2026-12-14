@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 6 (Frontend: staff screens). Delivery boy (rider) ka page: ready orders uthao, ghar pohanchao. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deliveries | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="theme-espresso">
+<header class="topbar">
+  <h1 class="biz-name">Servio</h1>
+  <nav id="staff-nav" class="tabs" aria-label="Staff pages"></nav>
+  <div class="userbar"><span id="user-name"></span><button id="logout" type="button">Log out</button></div>
+</header>
+
+<main class="rider">
+  <p class="error" id="err" role="alert"></p>
+  <section><h2>🛵 On the way (mine) <span class="count" id="c-mine">0</span></h2><div id="mine" class="rider-list"></div></section>
+  <section><h2>Ready to pick up <span class="count" id="c-ready">0</span></h2><div id="ready" class="rider-list"></div></section>
+  <section><h2>Being prepared <span class="count" id="c-cooking">0</span></h2><div id="cooking" class="rider-list"></div></section>
+  <section><h2>Delivered today <span class="count" id="c-done">0</span></h2><div id="done" class="rider-list"></div></section>
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script src="/static/rider.js?v=21"></script>
+</body>
+</html>

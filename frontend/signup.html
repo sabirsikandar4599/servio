@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 5 (Frontend). Customer sign up -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="auth-body theme-plum">
+<main class="auth-wrap">
+  <a class="brand small" href="/">Servio</a>
+  <form class="auth-card" id="form" novalidate>
+    <h2>Create your account</h2>
+    <p class="muted">Sign up once, then order any time.</p>
+
+    <label for="name">Your name</label>
+    <input id="name" autocomplete="name" placeholder="Ali Khan" required>
+
+    <label for="phone">Phone number <span class="optional">(optional)</span></label>
+    <input id="phone" inputmode="tel" autocomplete="tel" placeholder="03001234567">
+
+    <label for="email">Email <span class="optional">(optional, needed to reset your password)</span></label>
+    <input id="email" type="email" autocomplete="email" placeholder="ali@gmail.com" autocapitalize="none">
+    <p class="field-hint">Enter at least one: phone or email. No SIM? Just use your email.</p>
+
+    <label for="password">Password (at least 6 characters)</label>
+    <input id="password" type="password" autocomplete="new-password" required>
+
+    <label for="confirm">Confirm password</label>
+    <input id="confirm" type="password" autocomplete="new-password" required>
+
+    <p class="error" id="error" role="alert"></p>
+    <button type="submit" class="primary-btn">Create account</button>
+    <div id="google-slot" class="google-slot"></div>
+    <p class="auth-note">Already have an account? <a href="/signin">Sign in</a></p>
+  </form>
+  <p class="auth-note"><a href="/">← Back</a></p>
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script>
+if (getToken("customer")) location.replace(homeFor("customer"));
+setupGoogleButton("google-slot", "error");
+
+document.getElementById("form").onsubmit = async e => {
+  e.preventDefault();
+  const error = document.getElementById("error");
+  const password = document.getElementById("password").value;
+  error.textContent = "";
+  if (password !== document.getElementById("confirm").value) {
+    error.textContent = "The two passwords do not match.";
+    return;
+  }
+  const res = await fetch("/api/signup", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      name: document.getElementById("name").value,
+      phone: document.getElementById("phone").value,
+      email: document.getElementById("email").value,
+      password,
+    }),
+  });
+  const data = await res.json();
+  if (!res.ok) { error.textContent = data.detail || "Could not create the account."; return; }
+  saveLogin("customer", data);
+  location.href = homeFor("customer");
+};
+</script>
+</body>
+</html>

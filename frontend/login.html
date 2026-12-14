@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 5 (Frontend). Staff sign in: owner, manager, staff. Link: /s/<dukaan>/staff (aur Servio team: /staff) -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staff sign in | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="auth-body staff-auth theme-charcoal">
+<main class="auth-wrap">
+  <h1 class="brand">Servio</h1>
+  <p class="tagline">Staff area</p>
+
+  <form class="auth-card" id="form" novalidate>
+    <h2>Staff sign in</h2>
+    <p class="muted" id="who">For the shop owner, managers and staff. Owners: use the email you set up the shop with.</p>
+
+    <label for="username">Email or username</label>
+    <input id="username" autocomplete="username" autocapitalize="none" required>
+
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+
+    <p class="error" id="error" role="alert"></p>
+    <button type="submit" class="primary-btn">Sign in</button>
+    <p id="forgot-wrap" style="text-align:right;margin:8px 0 0"><a class="forgot-link" href="/forgot">Shop owner? Forgot password</a></p>
+
+  </form>
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script>
+// Dukaan ke link pe: dukaan ka naam. Seedha /staff (bina dukaan): sirf Servio team.
+if (SHOP) showBusinessName().then(b => { document.querySelector(".tagline").textContent = b.name; });
+else document.getElementById("who").textContent =
+     "Shop owners, managers, staff and riders: sign in here and we will open your own shop.";
+if (getToken("staff")) location.replace(homeFor("staff"));
+
+document.getElementById("form").onsubmit = async e => {
+  e.preventDefault();
+  const error = document.getElementById("error");
+  error.textContent = "";
+  const res = await fetch("/api/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      area: "staff",
+      username: document.getElementById("username").value,
+      password: document.getElementById("password").value,
+    }),
+  });
+  const data = await res.json();
+  if (!res.ok) { error.textContent = data.detail || "Could not sign in."; return; }
+  if (data.business && data.business !== SHOP) {
+    // Kisi aur dukaan ka account (ya Servio ke /staff se): seedha unki apni dukaan ka staff screen
+    saveLogin("staff", data, data.business);
+    const page = { kitchen: "/kitchen", rider: "/rider", manager: "/report", admin: "/report" }[data.role] || "/staff";
+    location.href = `/s/${data.business}${page}`;
+    return;
+  }
+  saveLogin("staff", data);
+  location.href = homeFor("staff");
+};
+</script>
+</body>
+</html>

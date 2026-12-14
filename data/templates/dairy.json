@@ -1,0 +1,377 @@
+{
+  "_owner": "Member 10 (Testing + data). Dummy prices for the demo.",
+  "type": "dairy",
+  "title": "Dairy shop",
+  "name": "Servio Dairy",
+  "theme": "theme-sky",
+  "description": "Fresh milk, dahi, lassi, makhan, desi ghee, paneer, eggs and kheer. By litre, kg, dozen or piece.",
+  "labels": {
+    "catalog": "products",
+    "extras": "options",
+    "staff_screen": "Dairy counter",
+    "staff_team": "dairy counter",
+    "preparing": "Packing",
+    "sales": "Dairy sales",
+    "tagline": "Order fresh dairy by chat"
+  },
+  "eta_options": [
+    10,
+    15,
+    30,
+    45
+  ],
+  "order_types": [
+    {
+      "id": "takeaway",
+      "label": "Pickup from shop",
+      "ready_msg": "is ready. Please collect it from the shop"
+    },
+    {
+      "id": "delivery",
+      "label": "Home delivery",
+      "ready_msg": "is on its way to you"
+    }
+  ],
+  "delivery": {
+    "_note": "Dummy distances from the shop. Within free_km delivery is free. After that: base_charge + per_km for every extra km.",
+    "free_km": 3,
+    "base_charge": 80,
+    "per_km": 25,
+    "max_km": 8,
+    "areas": [
+      {
+        "name": "Gulberg",
+        "km": 1
+      },
+      {
+        "name": "Shadman",
+        "km": 4
+      },
+      {
+        "name": "Model Town",
+        "km": 5
+      },
+      {
+        "name": "Cantt",
+        "km": 6
+      },
+      {
+        "name": "DHA",
+        "km": 8
+      },
+      {
+        "name": "Bahria Town",
+        "km": 22
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "d_fresh_milk",
+      "name": "Fresh milk",
+      "category": "Milk",
+      "unit": "litre",
+      "stock": 80,
+      "extras": [],
+      "price": 220,
+      "choice": {
+        "title": "Milk",
+        "options": [
+          "Cow",
+          "Buffalo"
+        ]
+      },
+      "note": "Fresh every morning. Daily delivery available.",
+      "qty_options": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "d_flavoured_milk",
+      "name": "Flavoured milk",
+      "category": "Milk",
+      "unit": "piece",
+      "stock": 30,
+      "extras": [],
+      "price": 180,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Chocolate",
+          "Strawberry",
+          "Banana",
+          "Pista"
+        ]
+      },
+      "note": "250 ml bottle."
+    },
+    {
+      "id": "d_dahi_yogurt",
+      "name": "Dahi (yogurt)",
+      "category": "Yogurt & lassi",
+      "unit": "kg",
+      "stock": 40,
+      "extras": [],
+      "price": 280,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Plain",
+          "Sweet"
+        ]
+      },
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "d_lassi",
+      "name": "Lassi",
+      "category": "Yogurt & lassi",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "glass",
+          "name": "Glass",
+          "price": 150
+        },
+        {
+          "id": "1_litre_bottle",
+          "name": "1 litre bottle",
+          "price": 400
+        }
+      ],
+      "price": 150,
+      "choice": {
+        "title": "Taste",
+        "options": [
+          "Meethi",
+          "Namkeen"
+        ]
+      }
+    },
+    {
+      "id": "d_raita",
+      "name": "Raita",
+      "category": "Yogurt & lassi",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [],
+      "price": 120,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Zeera",
+          "Mint",
+          "Cucumber"
+        ]
+      },
+      "note": "250 g cup."
+    },
+    {
+      "id": "d_desi_makhan",
+      "name": "Desi makhan",
+      "category": "Butter, cream & ghee",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 1800,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "d_malai",
+      "name": "Malai",
+      "category": "Butter, cream & ghee",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 1600,
+      "qty_options": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "id": "d_desi_ghee",
+      "name": "Desi ghee",
+      "category": "Butter, cream & ghee",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 2600,
+      "choice": {
+        "title": "Milk",
+        "options": [
+          "Cow",
+          "Buffalo"
+        ]
+      },
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "d_fresh_cream",
+      "name": "Fresh cream",
+      "category": "Butter, cream & ghee",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "price": 300,
+      "note": "200 ml."
+    },
+    {
+      "id": "d_paneer",
+      "name": "Paneer",
+      "category": "Cheese",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 1600,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "d_mozzarella",
+      "name": "Mozzarella",
+      "category": "Cheese",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "200_g",
+          "name": "200 g",
+          "price": 550
+        },
+        {
+          "id": "500_g",
+          "name": "500 g",
+          "price": 1250
+        }
+      ],
+      "price": 550
+    },
+    {
+      "id": "d_cheddar_block",
+      "name": "Cheddar block",
+      "category": "Cheese",
+      "unit": "pack",
+      "stock": 10,
+      "extras": [],
+      "price": 900,
+      "note": "200 g."
+    },
+    {
+      "id": "d_farm_eggs",
+      "name": "Farm eggs",
+      "category": "Eggs",
+      "unit": "dozen",
+      "stock": 40,
+      "extras": [],
+      "price": 420
+    },
+    {
+      "id": "d_desi_eggs",
+      "name": "Desi eggs",
+      "category": "Eggs",
+      "unit": "dozen",
+      "stock": 15,
+      "extras": [],
+      "price": 780
+    },
+    {
+      "id": "d_kheer",
+      "name": "Kheer",
+      "category": "Sweets",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "bowl",
+          "name": "Bowl",
+          "price": 200
+        },
+        {
+          "id": "1_kg",
+          "name": "1 kg",
+          "price": 900
+        }
+      ],
+      "price": 200
+    },
+    {
+      "id": "d_kulfi",
+      "name": "Kulfi",
+      "category": "Sweets",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [],
+      "price": 150,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Malai",
+          "Pista",
+          "Mango",
+          "Badam"
+        ]
+      }
+    },
+    {
+      "id": "d_rabri",
+      "name": "Rabri",
+      "category": "Sweets",
+      "unit": "kg",
+      "stock": 8,
+      "extras": [],
+      "price": 1500,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "d_khoya",
+      "name": "Khoya",
+      "category": "Sweets",
+      "unit": "kg",
+      "stock": 6,
+      "extras": [],
+      "price": 1400,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "d_doodh_dulari",
+      "name": "Doodh dulari",
+      "category": "Sweets",
+      "unit": "piece",
+      "stock": 0,
+      "extras": [],
+      "price": 350,
+      "note": "Seasonal."
+    }
+  ]
+}

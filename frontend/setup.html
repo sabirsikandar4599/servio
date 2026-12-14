@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!-- OWNER: Lead + Member 8. Dukaan ka owner khud apni dukaan aur chatbot banata hai (admin ki zaroorat nahi). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up your shop | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="setup-body theme-navy">
+<main class="setup-wrap">
+  <a class="brand small" href="/">Servio</a>
+
+  <!-- Step 1: shop + menu -->
+  <section class="setup-card" id="step-shop">
+    <p class="setup-step">Step 1 of 3</p>
+    <h2>Set up your shop</h2>
+    <p class="muted">Tell us about your business and paste your menu or product list. We will build your ordering chatbot with its own link.</p>
+
+    <label for="shop">Shop name</label>
+    <input id="shop" placeholder="Ali Biryani House" autocomplete="organization">
+
+    <label for="type">Business type</label>
+    <select id="type">
+      <option value="other">Not sure / other (we will guess)</option>
+      <option value="restaurant">Restaurant</option>
+      <option value="cafe">Cafe</option>
+      <option value="bakery">Bakery &amp; sweets</option>
+      <option value="meat_shop">Meat shop</option>
+      <option value="dairy">Dairy shop</option>
+      <option value="grocery">Grocery store</option>
+      <option value="general">Any other shop (pharmacy, flowers, stationery…)</option>
+    </select>
+
+    <label for="menu">Your menu or products</label>
+    <textarea id="menu" rows="11" placeholder="One item per line with its price. For example:
+Burgers
+Zinger burger 650
+Beef burger 750
+Pizza: Small 800, Medium 1200, Large 1600
+Chicken per kg 820
+Fries 250, Coke 180"></textarea>
+    <p class="field-hint">Headings without a price become categories. Write "per kg", "per litre" or "dozen" when you sell by weight, volume or dozen.</p>
+
+    <p class="error" id="error1" role="alert"></p>
+    <button type="button" class="primary-btn big" id="read">Build my chatbot</button>
+  </section>
+
+  <!-- Loading -->
+  <section class="setup-card setup-loading" id="step-load" hidden>
+    <div class="spinner" aria-hidden="true"></div>
+    <h2>Your chatbot is in process…</h2>
+    <ul class="load-steps" id="load-steps">
+      <li>Reading your menu</li>
+      <li>Finding categories and prices</li>
+      <li>Setting units and sizes</li>
+      <li>Setting up your staff screen</li>
+      <li>Preparing your chatbot</li>
+    </ul>
+  </section>
+
+  <!-- Step 2: preview -->
+  <section class="setup-card wide" id="step-preview" hidden>
+    <p class="setup-step">Step 2 of 3</p>
+    <h2>Check your items</h2>
+    <p class="muted" id="preview-note"></p>
+    <div class="table-wrap">
+      <table class="preview">
+        <thead><tr><th>Item</th><th>Category</th><th>Unit</th><th class="num">Price (Rs)</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div class="setup-actions">
+      <button type="button" class="link-btn" id="add-row">+ Add item</button>
+      <button type="button" class="link-btn" id="back1">← Edit menu text</button>
+    </div>
+    <button type="button" class="primary-btn big" id="to-account">Looks good, continue</button>
+  </section>
+
+  <!-- Step 3: owner account -->
+  <section class="setup-card" id="step-account" hidden>
+    <p class="setup-step">Step 3 of 3</p>
+    <h2>Your owner account</h2>
+    <p class="muted">You will use this to see orders, reports and your staff screen.</p>
+    <label for="owner">Your name</label>
+    <input id="owner" autocomplete="name" placeholder="Ali Khan">
+    <label for="email">Email</label>
+    <input id="email" type="email" autocomplete="email" autocapitalize="none" placeholder="ali@gmail.com">
+    <label for="password">Password (at least 6 characters)</label>
+    <input id="password" type="password" autocomplete="new-password">
+    <p class="error" id="error3" role="alert"></p>
+    <button type="button" class="primary-btn big" id="launch">Launch my chatbot</button>
+    <button type="button" class="link-btn" id="back2">← Back to items</button>
+  </section>
+
+  <!-- Done -->
+  <section class="setup-card" id="step-done" hidden>
+    <div class="done-badge" aria-hidden="true">✓</div>
+    <h2 id="done-title">Your chatbot is live!</h2>
+    <p class="muted" id="done-text"></p>
+    <label for="link">Share this link with your customers</label>
+    <div class="copy-row"><input id="link" readonly><button type="button" class="primary-btn" id="copy">Copy</button></div>
+    <div class="done-links">
+      <a class="primary-btn" id="go-staff" href="/kitchen">Open my staff screen</a>
+      <a class="link-btn" id="go-shop" href="/" target="_blank">See my shop page</a>
+      <a class="link-btn" id="go-report" href="/report">Reports</a>
+    </div>
+  </section>
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script src="/static/setup.js?v=21"></script>
+</body>
+</html>

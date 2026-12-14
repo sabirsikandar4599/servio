@@ -1,0 +1,671 @@
+{
+  "_owner": "Member 10 (Testing + data). Dummy prices for the demo.",
+  "type": "cafe",
+  "title": "Cafe",
+  "name": "Servio Cafe",
+  "theme": "theme-espresso",
+  "description": "Chai, coffee, shakes, breakfast, sandwiches and desserts. Dine-in, takeaway or delivery.",
+  "labels": {
+    "catalog": "menu",
+    "extras": "extras",
+    "staff_screen": "Barista",
+    "staff_team": "barista",
+    "preparing": "Making",
+    "sales": "Cafe sales",
+    "tagline": "Order your coffee by chat"
+  },
+  "eta_options": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "order_types": [
+    {
+      "id": "dine-in",
+      "label": "Dine-in",
+      "ready_msg": "is coming to your table"
+    },
+    {
+      "id": "takeaway",
+      "label": "Pickup from counter",
+      "ready_msg": "is ready. Please collect it from the counter"
+    },
+    {
+      "id": "delivery",
+      "label": "Home delivery",
+      "ready_msg": "is on its way to you"
+    }
+  ],
+  "delivery": {
+    "_note": "Dummy distances from the shop. Within free_km delivery is free. After that: base_charge + per_km for every extra km.",
+    "free_km": 2,
+    "base_charge": 100,
+    "per_km": 30,
+    "max_km": 6,
+    "areas": [
+      {
+        "name": "Gulberg",
+        "km": 1
+      },
+      {
+        "name": "Shadman",
+        "km": 4
+      },
+      {
+        "name": "Model Town",
+        "km": 5
+      },
+      {
+        "name": "Cantt",
+        "km": 6
+      },
+      {
+        "name": "DHA",
+        "km": 8
+      },
+      {
+        "name": "Bahria Town",
+        "km": 22
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "c_doodh_patti_chai",
+      "name": "Doodh patti chai",
+      "category": "Hot drinks",
+      "unit": "piece",
+      "stock": 80,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "cup",
+          "name": "Cup",
+          "price": 120
+        },
+        {
+          "id": "mug",
+          "name": "Mug",
+          "price": 180
+        }
+      ],
+      "price": 120,
+      "choice": {
+        "title": "Sugar",
+        "options": [
+          "No sugar",
+          "Less sugar",
+          "Normal"
+        ]
+      }
+    },
+    {
+      "id": "c_kashmiri_chai",
+      "name": "Kashmiri chai",
+      "category": "Hot drinks",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [
+        {
+          "id": "extra_pista_badam",
+          "name": "Extra pista & badam",
+          "price": 80
+        }
+      ],
+      "price": 250
+    },
+    {
+      "id": "c_green_tea",
+      "name": "Green tea",
+      "category": "Hot drinks",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [],
+      "price": 150,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Plain",
+          "Lemon & honey",
+          "Mint"
+        ]
+      }
+    },
+    {
+      "id": "c_cappuccino",
+      "name": "Cappuccino",
+      "category": "Hot drinks",
+      "unit": "piece",
+      "stock": 60,
+      "extras": [
+        {
+          "id": "extra_shot",
+          "name": "Extra shot",
+          "price": 150
+        },
+        {
+          "id": "caramel_syrup",
+          "name": "Caramel syrup",
+          "price": 100
+        },
+        {
+          "id": "hazelnut_syrup",
+          "name": "Hazelnut syrup",
+          "price": 100
+        },
+        {
+          "id": "whipped_cream",
+          "name": "Whipped cream",
+          "price": 80
+        }
+      ],
+      "sizes": [
+        {
+          "id": "small",
+          "name": "Small",
+          "price": 450
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 550
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 650
+        }
+      ],
+      "price": 450
+    },
+    {
+      "id": "c_cafe_latte",
+      "name": "Cafe latte",
+      "category": "Hot drinks",
+      "unit": "piece",
+      "stock": 60,
+      "extras": [
+        {
+          "id": "extra_shot",
+          "name": "Extra shot",
+          "price": 150
+        },
+        {
+          "id": "caramel_syrup",
+          "name": "Caramel syrup",
+          "price": 100
+        },
+        {
+          "id": "hazelnut_syrup",
+          "name": "Hazelnut syrup",
+          "price": 100
+        },
+        {
+          "id": "whipped_cream",
+          "name": "Whipped cream",
+          "price": 80
+        }
+      ],
+      "sizes": [
+        {
+          "id": "small",
+          "name": "Small",
+          "price": 450
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 550
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 650
+        }
+      ],
+      "price": 450
+    },
+    {
+      "id": "c_americano",
+      "name": "Americano",
+      "category": "Hot drinks",
+      "unit": "piece",
+      "stock": 60,
+      "extras": [
+        {
+          "id": "extra_shot",
+          "name": "Extra shot",
+          "price": 150
+        }
+      ],
+      "sizes": [
+        {
+          "id": "small",
+          "name": "Small",
+          "price": 400
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 480
+        }
+      ],
+      "price": 400
+    },
+    {
+      "id": "c_espresso",
+      "name": "Espresso",
+      "category": "Hot drinks",
+      "unit": "piece",
+      "stock": 60,
+      "extras": [
+        {
+          "id": "double_shot",
+          "name": "Double shot",
+          "price": 150
+        }
+      ],
+      "price": 350
+    },
+    {
+      "id": "c_hot_chocolate",
+      "name": "Hot chocolate",
+      "category": "Hot drinks",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [
+        {
+          "id": "marshmallows",
+          "name": "Marshmallows",
+          "price": 80
+        },
+        {
+          "id": "whipped_cream",
+          "name": "Whipped cream",
+          "price": 80
+        }
+      ],
+      "price": 550
+    },
+    {
+      "id": "c_iced_latte",
+      "name": "Iced latte",
+      "category": "Cold drinks",
+      "unit": "piece",
+      "stock": 50,
+      "extras": [
+        {
+          "id": "extra_shot",
+          "name": "Extra shot",
+          "price": 150
+        },
+        {
+          "id": "caramel_syrup",
+          "name": "Caramel syrup",
+          "price": 100
+        },
+        {
+          "id": "hazelnut_syrup",
+          "name": "Hazelnut syrup",
+          "price": 100
+        },
+        {
+          "id": "whipped_cream",
+          "name": "Whipped cream",
+          "price": 80
+        }
+      ],
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 550
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 650
+        }
+      ],
+      "price": 550
+    },
+    {
+      "id": "c_cold_coffee",
+      "name": "Cold coffee",
+      "category": "Cold drinks",
+      "unit": "piece",
+      "stock": 50,
+      "extras": [
+        {
+          "id": "ice_cream_scoop",
+          "name": "Ice cream scoop",
+          "price": 120
+        }
+      ],
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 500
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 600
+        }
+      ],
+      "price": 500
+    },
+    {
+      "id": "c_frappe",
+      "name": "Frappe",
+      "category": "Cold drinks",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [
+        {
+          "id": "whipped_cream",
+          "name": "Whipped cream",
+          "price": 80
+        }
+      ],
+      "price": 650,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Caramel",
+          "Mocha",
+          "Vanilla",
+          "Lotus"
+        ]
+      }
+    },
+    {
+      "id": "c_lemonade",
+      "name": "Lemonade",
+      "category": "Cold drinks",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [],
+      "price": 350,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Classic",
+          "Mint",
+          "Strawberry"
+        ]
+      }
+    },
+    {
+      "id": "c_iced_tea",
+      "name": "Iced tea",
+      "category": "Cold drinks",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [],
+      "price": 380,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Peach",
+          "Lemon"
+        ]
+      }
+    },
+    {
+      "id": "c_milkshake",
+      "name": "Milkshake",
+      "category": "Shakes",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "price": 550
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 680
+        }
+      ],
+      "price": 550,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Oreo",
+          "Mango",
+          "Strawberry",
+          "Nutella",
+          "Lotus"
+        ]
+      }
+    },
+    {
+      "id": "c_anda_paratha",
+      "name": "Anda paratha",
+      "category": "Breakfast",
+      "unit": "piece",
+      "stock": 30,
+      "extras": [
+        {
+          "id": "extra_egg",
+          "name": "Extra egg",
+          "price": 80
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "price": 100
+        }
+      ],
+      "price": 350,
+      "choice": {
+        "title": "Egg",
+        "options": [
+          "Fried",
+          "Omelette"
+        ]
+      }
+    },
+    {
+      "id": "c_chicken_paratha_roll",
+      "name": "Chicken paratha roll",
+      "category": "Breakfast",
+      "unit": "piece",
+      "stock": 30,
+      "extras": [
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "price": 100
+        }
+      ],
+      "price": 450
+    },
+    {
+      "id": "c_pancakes",
+      "name": "Pancakes",
+      "category": "Breakfast",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [],
+      "price": 650,
+      "choice": {
+        "title": "Topping",
+        "options": [
+          "Maple syrup",
+          "Nutella",
+          "Honey"
+        ]
+      },
+      "note": "Stack of 3."
+    },
+    {
+      "id": "c_french_toast",
+      "name": "French toast",
+      "category": "Breakfast",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [
+        {
+          "id": "nutella",
+          "name": "Nutella",
+          "price": 100
+        }
+      ],
+      "price": 550
+    },
+    {
+      "id": "c_cheese_omelette_with_toast",
+      "name": "Cheese omelette with toast",
+      "category": "Breakfast",
+      "unit": "piece",
+      "stock": 25,
+      "extras": [],
+      "price": 500
+    },
+    {
+      "id": "c_club_sandwich",
+      "name": "Club sandwich",
+      "category": "Sandwiches",
+      "unit": "piece",
+      "stock": 25,
+      "extras": [
+        {
+          "id": "fries",
+          "name": "Fries",
+          "price": 150
+        }
+      ],
+      "price": 650
+    },
+    {
+      "id": "c_grilled_chicken_sandwich",
+      "name": "Grilled chicken sandwich",
+      "category": "Sandwiches",
+      "unit": "piece",
+      "stock": 25,
+      "extras": [
+        {
+          "id": "fries",
+          "name": "Fries",
+          "price": 150
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "price": 100
+        }
+      ],
+      "price": 700
+    },
+    {
+      "id": "c_chicken_panini",
+      "name": "Chicken panini",
+      "category": "Sandwiches",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [],
+      "price": 750,
+      "choice": {
+        "title": "Sauce",
+        "options": [
+          "Pesto",
+          "Peri peri",
+          "BBQ"
+        ]
+      }
+    },
+    {
+      "id": "c_croissant",
+      "name": "Croissant",
+      "category": "Sandwiches",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "plain",
+          "name": "Plain",
+          "price": 350
+        },
+        {
+          "id": "chocolate",
+          "name": "Chocolate",
+          "price": 450
+        },
+        {
+          "id": "chicken_cheese",
+          "name": "Chicken & cheese",
+          "price": 600
+        }
+      ],
+      "price": 350
+    },
+    {
+      "id": "c_cheesecake_slice",
+      "name": "Cheesecake slice",
+      "category": "Desserts",
+      "unit": "piece",
+      "stock": 15,
+      "extras": [],
+      "price": 650,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Plain",
+          "Blueberry",
+          "Lotus"
+        ]
+      }
+    },
+    {
+      "id": "c_brownie_with_ice_cream",
+      "name": "Brownie with ice cream",
+      "category": "Desserts",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [],
+      "price": 550
+    },
+    {
+      "id": "c_molten_lava_cake",
+      "name": "Molten lava cake",
+      "category": "Desserts",
+      "unit": "piece",
+      "stock": 0,
+      "extras": [],
+      "price": 600
+    },
+    {
+      "id": "c_cookie",
+      "name": "Cookie",
+      "category": "Desserts",
+      "unit": "piece",
+      "stock": 30,
+      "extras": [],
+      "price": 250,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Chocolate chip",
+          "Double chocolate",
+          "Oatmeal"
+        ]
+      }
+    }
+  ],
+  "tables": [
+    2,
+    2,
+    4,
+    4,
+    6,
+    8
+  ]
+}

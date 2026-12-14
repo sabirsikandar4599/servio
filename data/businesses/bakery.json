@@ -1,0 +1,683 @@
+{
+  "_owner": "Member 10 (Testing + data). Dummy prices for the demo.",
+  "type": "bakery",
+  "title": "Bakery & sweets",
+  "name": "Servio Bakers & Sweets",
+  "theme": "theme-cocoa",
+  "description": "Cakes, pastries, mithai by kg, patties, samosas and bakery biscuits. Pickup or home delivery.",
+  "labels": {
+    "catalog": "products",
+    "extras": "add-ons",
+    "staff_screen": "Bakery counter",
+    "staff_team": "bakery counter",
+    "preparing": "Packing",
+    "sales": "Bakery sales",
+    "tagline": "Order cakes and mithai by chat"
+  },
+  "eta_options": [
+    10,
+    20,
+    30,
+    60
+  ],
+  "order_types": [
+    {
+      "id": "takeaway",
+      "label": "Pickup from bakery",
+      "ready_msg": "is ready. Please collect it from the bakery"
+    },
+    {
+      "id": "delivery",
+      "label": "Home delivery",
+      "ready_msg": "is on its way to you"
+    }
+  ],
+  "delivery": {
+    "_note": "Dummy distances from the shop. Within free_km delivery is free. After that: base_charge + per_km for every extra km.",
+    "free_km": 3,
+    "base_charge": 100,
+    "per_km": 30,
+    "max_km": 10,
+    "areas": [
+      {
+        "name": "Gulberg",
+        "km": 1
+      },
+      {
+        "name": "Shadman",
+        "km": 4
+      },
+      {
+        "name": "Model Town",
+        "km": 5
+      },
+      {
+        "name": "Cantt",
+        "km": 6
+      },
+      {
+        "name": "DHA",
+        "km": 8
+      },
+      {
+        "name": "Bahria Town",
+        "km": 22
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "b_chocolate_fudge_cake",
+      "name": "Chocolate fudge cake",
+      "category": "Cakes",
+      "unit": "piece",
+      "stock": 10,
+      "extras": [
+        {
+          "id": "name_on_cake",
+          "name": "Name on cake",
+          "price": 0
+        },
+        {
+          "id": "candles",
+          "name": "Candles",
+          "price": 50
+        },
+        {
+          "id": "extra_cream",
+          "name": "Extra cream",
+          "price": 200
+        }
+      ],
+      "sizes": [
+        {
+          "id": "1_pound",
+          "name": "1 pound",
+          "price": 1300
+        },
+        {
+          "id": "2_pound",
+          "name": "2 pound",
+          "price": 2500
+        },
+        {
+          "id": "3_pound",
+          "name": "3 pound",
+          "price": 3600
+        }
+      ],
+      "price": 1300
+    },
+    {
+      "id": "b_black_forest_cake",
+      "name": "Black forest cake",
+      "category": "Cakes",
+      "unit": "piece",
+      "stock": 10,
+      "extras": [
+        {
+          "id": "name_on_cake",
+          "name": "Name on cake",
+          "price": 0
+        },
+        {
+          "id": "candles",
+          "name": "Candles",
+          "price": 50
+        },
+        {
+          "id": "extra_cream",
+          "name": "Extra cream",
+          "price": 200
+        }
+      ],
+      "sizes": [
+        {
+          "id": "1_pound",
+          "name": "1 pound",
+          "price": 1250
+        },
+        {
+          "id": "2_pound",
+          "name": "2 pound",
+          "price": 2400
+        },
+        {
+          "id": "3_pound",
+          "name": "3 pound",
+          "price": 3500
+        }
+      ],
+      "price": 1250
+    },
+    {
+      "id": "b_pineapple_cake",
+      "name": "Pineapple cake",
+      "category": "Cakes",
+      "unit": "piece",
+      "stock": 10,
+      "extras": [
+        {
+          "id": "name_on_cake",
+          "name": "Name on cake",
+          "price": 0
+        },
+        {
+          "id": "candles",
+          "name": "Candles",
+          "price": 50
+        },
+        {
+          "id": "extra_cream",
+          "name": "Extra cream",
+          "price": 200
+        }
+      ],
+      "sizes": [
+        {
+          "id": "1_pound",
+          "name": "1 pound",
+          "price": 1100
+        },
+        {
+          "id": "2_pound",
+          "name": "2 pound",
+          "price": 2100
+        },
+        {
+          "id": "3_pound",
+          "name": "3 pound",
+          "price": 3100
+        }
+      ],
+      "price": 1100
+    },
+    {
+      "id": "b_red_velvet_cake",
+      "name": "Red velvet cake",
+      "category": "Cakes",
+      "unit": "piece",
+      "stock": 6,
+      "extras": [
+        {
+          "id": "name_on_cake",
+          "name": "Name on cake",
+          "price": 0
+        },
+        {
+          "id": "candles",
+          "name": "Candles",
+          "price": 50
+        },
+        {
+          "id": "extra_cream",
+          "name": "Extra cream",
+          "price": 200
+        }
+      ],
+      "sizes": [
+        {
+          "id": "1_pound",
+          "name": "1 pound",
+          "price": 1500
+        },
+        {
+          "id": "2_pound",
+          "name": "2 pound",
+          "price": 2900
+        },
+        {
+          "id": "3_pound",
+          "name": "3 pound",
+          "price": 4200
+        }
+      ],
+      "price": 1500
+    },
+    {
+      "id": "b_coffee_cake",
+      "name": "Coffee cake",
+      "category": "Cakes",
+      "unit": "piece",
+      "stock": 0,
+      "extras": [
+        {
+          "id": "name_on_cake",
+          "name": "Name on cake",
+          "price": 0
+        },
+        {
+          "id": "candles",
+          "name": "Candles",
+          "price": 50
+        },
+        {
+          "id": "extra_cream",
+          "name": "Extra cream",
+          "price": 200
+        }
+      ],
+      "sizes": [
+        {
+          "id": "1_pound",
+          "name": "1 pound",
+          "price": 1300
+        },
+        {
+          "id": "2_pound",
+          "name": "2 pound",
+          "price": 2500
+        }
+      ],
+      "price": 1300
+    },
+    {
+      "id": "b_pastry",
+      "name": "Pastry",
+      "category": "Pastries",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [],
+      "price": 180,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Chocolate",
+          "Pineapple",
+          "Black forest",
+          "Coffee"
+        ]
+      }
+    },
+    {
+      "id": "b_cupcakes",
+      "name": "Cupcakes",
+      "category": "Pastries",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "price": 650,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Chocolate",
+          "Vanilla",
+          "Red velvet",
+          "Mixed"
+        ]
+      },
+      "note": "Pack of 6."
+    },
+    {
+      "id": "b_brownie",
+      "name": "Brownie",
+      "category": "Pastries",
+      "unit": "piece",
+      "stock": 30,
+      "extras": [
+        {
+          "id": "nutella_topping",
+          "name": "Nutella topping",
+          "price": 100
+        }
+      ],
+      "price": 250
+    },
+    {
+      "id": "b_cream_roll",
+      "name": "Cream roll",
+      "category": "Pastries",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [],
+      "price": 90
+    },
+    {
+      "id": "b_donut",
+      "name": "Donut",
+      "category": "Pastries",
+      "unit": "piece",
+      "stock": 25,
+      "extras": [],
+      "price": 200,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Chocolate",
+          "Glazed",
+          "Strawberry"
+        ]
+      }
+    },
+    {
+      "id": "b_gulab_jamun",
+      "name": "Gulab jamun",
+      "category": "Mithai",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [],
+      "price": 1300,
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "b_barfi",
+      "name": "Barfi",
+      "category": "Mithai",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 1600,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Plain",
+          "Pista",
+          "Coconut",
+          "Chocolate"
+        ]
+      },
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "b_ras_malai",
+      "name": "Ras malai",
+      "category": "Mithai",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 1700,
+      "note": "Served chilled.",
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "b_laddu",
+      "name": "Laddu",
+      "category": "Mithai",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [],
+      "price": 1200,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Motichoor",
+          "Besan"
+        ]
+      },
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "b_jalebi",
+      "name": "Jalebi",
+      "category": "Mithai",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 900,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "b_chamcham",
+      "name": "Chamcham",
+      "category": "Mithai",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 1400,
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "b_kalakand",
+      "name": "Kalakand",
+      "category": "Mithai",
+      "unit": "kg",
+      "stock": 8,
+      "extras": [],
+      "price": 1800,
+      "qty_options": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "b_patisa",
+      "name": "Patisa",
+      "category": "Mithai",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 1100,
+      "qty_options": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "b_mix_mithai_box",
+      "name": "Mix mithai box",
+      "category": "Mithai",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "1_kg_box",
+          "name": "1 kg box",
+          "price": 1500
+        },
+        {
+          "id": "2_kg_box",
+          "name": "2 kg box",
+          "price": 2900
+        }
+      ],
+      "price": 1500,
+      "note": "For gifts and events."
+    },
+    {
+      "id": "b_patties",
+      "name": "Patties",
+      "category": "Savoury",
+      "unit": "piece",
+      "stock": 40,
+      "extras": [],
+      "price": 120,
+      "choice": {
+        "title": "Filling",
+        "options": [
+          "Chicken",
+          "Vegetable",
+          "Qeema"
+        ]
+      }
+    },
+    {
+      "id": "b_samosa",
+      "name": "Samosa",
+      "category": "Savoury",
+      "unit": "piece",
+      "stock": 50,
+      "extras": [],
+      "price": 80,
+      "choice": {
+        "title": "Filling",
+        "options": [
+          "Aloo",
+          "Chicken",
+          "Qeema"
+        ]
+      }
+    },
+    {
+      "id": "b_chicken_puff",
+      "name": "Chicken puff",
+      "category": "Savoury",
+      "unit": "piece",
+      "stock": 30,
+      "extras": [],
+      "price": 180
+    },
+    {
+      "id": "b_club_sandwich",
+      "name": "Club sandwich",
+      "category": "Savoury",
+      "unit": "piece",
+      "stock": 20,
+      "extras": [],
+      "price": 450
+    },
+    {
+      "id": "b_pizza_slice",
+      "name": "Pizza slice",
+      "category": "Savoury",
+      "unit": "piece",
+      "stock": 0,
+      "extras": [],
+      "price": 350,
+      "choice": {
+        "title": "Flavour",
+        "options": [
+          "Chicken tikka",
+          "Fajita"
+        ]
+      }
+    },
+    {
+      "id": "b_nimko_mix",
+      "name": "Nimko mix",
+      "category": "Savoury",
+      "unit": "kg",
+      "stock": 15,
+      "extras": [],
+      "price": 900,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "b_bakery_biscuits",
+      "name": "Bakery biscuits",
+      "category": "Biscuits & bread",
+      "unit": "kg",
+      "stock": 20,
+      "extras": [],
+      "price": 1000,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Nankhatai",
+          "Zeera",
+          "Coconut",
+          "Mixed"
+        ]
+      },
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "b_rusks",
+      "name": "Rusks",
+      "category": "Biscuits & bread",
+      "unit": "pack",
+      "stock": 20,
+      "extras": [],
+      "price": 300,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Plain",
+          "Cake rusk"
+        ]
+      }
+    },
+    {
+      "id": "b_bread",
+      "name": "Bread",
+      "category": "Biscuits & bread",
+      "unit": "pack",
+      "stock": 20,
+      "extras": [],
+      "sizes": [
+        {
+          "id": "small",
+          "name": "Small",
+          "price": 150
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "price": 220
+        }
+      ],
+      "price": 150,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "White",
+          "Brown",
+          "Milky"
+        ]
+      }
+    },
+    {
+      "id": "b_buns",
+      "name": "Buns",
+      "category": "Biscuits & bread",
+      "unit": "pack",
+      "stock": 15,
+      "extras": [],
+      "price": 180,
+      "choice": {
+        "title": "Type",
+        "options": [
+          "Burger buns",
+          "Sweet buns"
+        ]
+      }
+    },
+    {
+      "id": "b_khatai",
+      "name": "Khatai",
+      "category": "Biscuits & bread",
+      "unit": "kg",
+      "stock": 10,
+      "extras": [],
+      "price": 1100,
+      "qty_options": [
+        0.25,
+        0.5,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 7 (Frontend: manager pages). Owner / manager: dukaan ka naam, phone, ready-time buttons, delivery areas, tables. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="theme-teal">
+<header class="topbar">
+  <h1 class="biz-name">Servio</h1>
+  <nav id="staff-nav" class="tabs" aria-label="Staff pages"></nav>
+  <div class="userbar"><span id="user-name"></span><button id="logout" type="button">Log out</button></div>
+</header>
+
+<main class="report settings">
+  <div class="controls"><h2>Shop settings</h2></div>
+  <p class="muted">Changes show in the chatbot straight away. Your shop link stays the same.</p>
+
+  <form id="form" novalidate>
+    <section class="set-card">
+      <h3>Shop</h3>
+      <label for="s-name">Shop name</label>
+      <input id="s-name" maxlength="60" required>
+      <label for="s-phone">Shop phone number (customers can tap "📞 Call shop")</label>
+      <input id="s-phone" type="tel" maxlength="20" placeholder="03001234567 or 04235761234" autocomplete="tel">
+      <label for="s-eta">Ready-time buttons on the staff screen (minutes, comma separated)</label>
+      <input id="s-eta" placeholder="10, 15, 20, 30">
+      <label class="check-row"><input type="checkbox" id="s-always"> Open 24 hours (chatbot always takes orders)</label>
+      <div class="set-grid" id="hours-box">
+        <div><label for="s-open">Opens at</label><input id="s-open" type="time"></div>
+        <div><label for="s-close">Closes at</label><input id="s-close" type="time"></div>
+      </div>
+      <p class="muted" id="hours-note">When the shop is closed, customers can see the menu but cannot place an order.</p>
+    </section>
+
+    <section class="set-card">
+      <h3>Payments</h3>
+      <p class="muted">Cash (on delivery or at the counter) is always on. Add a JazzCash / Easypaisa number to let customers pay online.
+        They send the money and type the Transaction ID (TID); your staff checks it and taps "Mark paid".</p>
+      <div class="set-grid">
+        <div><label for="s-wallet">JazzCash / Easypaisa number</label>
+          <input id="s-wallet" type="tel" maxlength="13" placeholder="03001234567 (leave empty for cash only)"></div>
+        <div><label for="s-wallet-name">Account name</label>
+          <input id="s-wallet-name" maxlength="40" placeholder="e.g. Ahmed Ali"></div>
+      </div>
+    </section>
+
+    <section class="set-card">
+      <h3>Deals / promo codes</h3>
+      <p class="muted">Customers type the code in the chat (e.g. FIRST10) and get the discount on the items.</p>
+      <div class="promo-head"><span>Code</span><span>% off</span><span>Min order (Rs)</span><span>Day</span><span>First order only</span><span></span></div>
+      <div id="promos"></div>
+      <button type="button" class="link-btn" id="add-promo">+ Add promo code</button>
+    </section>
+
+    <section class="set-card" id="delivery-box" hidden>
+      <h3>Delivery</h3>
+      <div class="set-grid">
+        <div><label for="s-free">Free delivery up to (km)</label><input id="s-free" type="number" min="0" step="0.5"></div>
+        <div><label for="s-max">Deliver up to (km)</label><input id="s-max" type="number" min="1" step="0.5"></div>
+        <div><label for="s-base">Charge after free km (Rs)</label><input id="s-base" type="number" min="0" step="10"></div>
+        <div><label for="s-per">Plus per extra km (Rs)</label><input id="s-per" type="number" min="0" step="5"></div>
+      </div>
+      <h4>Areas and distance from the shop</h4>
+      <div id="areas"></div>
+      <button type="button" class="link-btn" id="add-area">+ Add area</button>
+    </section>
+
+    <section class="set-card" id="tables-box" hidden>
+      <h3>Tables (dine-in)</h3>
+      <p class="muted">One box per table: how many people it seats. Table 1 is the first box.</p>
+      <div id="tables" class="table-chips"></div>
+      <button type="button" class="link-btn" id="add-table">+ Add table</button>
+    </section>
+
+    <p class="error" id="err" role="alert"></p>
+    <p class="ok-msg" id="ok" role="status"></p>
+    <button type="submit" class="primary-btn" id="save">Save settings</button>
+  </form>
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script src="/static/settings.js?v=21"></script>
+</body>
+</html>

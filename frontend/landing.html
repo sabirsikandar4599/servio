@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!-- OWNER: Lead + Member 5 (Frontend). Dukaan ka pehla page. Naam, menu, photos aur labels business ki file se aate hain. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servio | Order by chat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="lp sp theme-navy">
+
+<!-- Hero: dukaan ki apni photo ke saath -->
+<section class="sp-hero" id="hero">
+  <header class="sp-top">
+    <a class="sp-logo" href="/"><span class="sp-mark" id="mark">S</span><span class="biz-name">Servio</span></a>
+    <nav class="sp-links" aria-label="Page">
+      <a href="#popular">Popular</a>
+      <a href="#full-menu" id="nav-menu">Menu</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <nav class="sp-auth" id="auth-links" aria-label="Account">
+      <a class="sp-btn glass" href="/signin">Sign in</a>
+      <a class="sp-btn gold" href="/signup">Create account</a>
+    </nav>
+  </header>
+
+  <div class="sp-hero-in">
+    <div class="sp-hero-text">
+      <p class="sp-kicker"><span class="sp-dot"></span> <span id="kicker">Open now · Order online</span></p>
+      <h1 id="headline">Order your food by chat</h1>
+      <p class="sp-lead" id="lead">Pick from the menu with buttons, add extras, and see your bill before you confirm.</p>
+      <div class="sp-cta" id="hero-cta">
+        <a class="sp-btn gold big" href="/signup">Start your order →</a>
+        <a class="sp-btn glass big" href="/signin">I already have an account</a>
+      </div>
+      <ul class="sp-ticks">
+        <li>Order in seconds</li>
+        <li>English &amp; Roman Urdu</li>
+        <li>Cash or JazzCash / Easypaisa</li>
+      </ul>
+    </div>
+
+    <div class="sp-phone" aria-label="Example of an order in the chat">
+      <div class="sp-phone-head"><span class="sp-mark small" id="mark2">S</span>
+        <div><strong class="biz-name">Servio</strong><small>● Online · replies in seconds</small></div></div>
+      <div class="lp-convo" id="demo"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Chhoti chhoti baatein: time, delivery, zabaan, payment -->
+<section class="sp-facts" aria-label="Good to know">
+  <div class="sp-wrap" id="facts"></div>
+</section>
+
+<main>
+  <!-- Popular: photo cards -->
+  <section class="sp-sec" id="popular">
+    <div class="sp-wrap">
+      <p class="sp-eyebrow">Customer favourites</p>
+      <div class="sp-head-row">
+        <h2 id="popular-title">Popular right now</h2>
+        <a class="sp-link" href="#full-menu">See the full menu →</a>
+      </div>
+      <div class="sp-cards" id="cards"><p class="lp-loading">Loading…</p></div>
+    </div>
+  </section>
+
+  <!-- Poora menu: category tabs -->
+  <section class="sp-sec sp-alt" id="full-menu">
+    <div class="sp-wrap">
+      <p class="sp-eyebrow" id="menu-eyebrow">Our menu</p>
+      <h2 id="menu-title">On the menu</h2>
+      <p class="sp-sub" id="menu-note">Prices include everything except delivery.</p>
+      <div class="sp-tabs" id="tabs" role="tablist"></div>
+      <div class="sp-menu" id="menu"><p class="lp-loading">Loading the menu…</p></div>
+    </div>
+  </section>
+
+  <!-- Kaise order karein -->
+  <section class="sp-sec sp-how" id="how">
+    <div class="sp-wrap">
+      <p class="sp-eyebrow light">Simple as a chat</p>
+      <h2 id="steps-title">How ordering works</h2>
+      <ol class="sp-steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <!-- Aakhri button: doosri photo ke saath -->
+  <section class="sp-band" id="band">
+    <div class="sp-wrap">
+      <h2 id="band-title">Hungry? We're ready when you are.</h2>
+      <p id="band-text">Dine-in, takeaway or delivery.</p>
+      <a class="sp-btn gold big" href="/signup" id="band-cta">Start your order →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="sp-foot">
+  <div class="sp-wrap">
+    <span class="sp-logo dark"><span class="sp-mark small" id="mark3">S</span><span class="biz-name">Servio</span></span>
+    <span>© <span id="year"></span> <span class="biz-name">Servio</span> · Photos from Unsplash</span>
+    <span class="sp-foot-links"><span id="foot-call"></span><a href="/" data-platform>Powered by Servio</a> · <a href="/staff">Staff sign in</a></span>
+  </div>
+</footer>
+
+<script src="/static/auth.js"></script>
+<script src="/static/photos.js"></script>
+<script src="/static/landing.js"></script>
+</body>
+</html>

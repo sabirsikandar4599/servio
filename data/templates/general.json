@@ -1,0 +1,69 @@
+{
+  "_owner": "Template for any other shop (non-food or unknown). Setup uses its labels.",
+  "type": "general",
+  "title": "Shop",
+  "description": "Any shop: products by piece, pack, dozen, litre or kg. Pickup or home delivery.",
+  "name": "Servio Shop",
+  "theme": "theme-slate",
+  "labels": {
+    "catalog": "products",
+    "extras": "options",
+    "staff_screen": "Order desk",
+    "staff_team": "order desk",
+    "preparing": "Packing",
+    "sales": "Sales",
+    "tagline": "Order from us by chat"
+  },
+  "eta_options": [
+    10,
+    20,
+    30,
+    60
+  ],
+  "order_types": [
+    {
+      "id": "takeaway",
+      "label": "Pickup from shop",
+      "ready_msg": "is packed. Please collect it from the shop"
+    },
+    {
+      "id": "delivery",
+      "label": "Home delivery",
+      "ready_msg": "is on its way to you"
+    }
+  ],
+  "delivery": {
+    "_note": "Dummy distances from the store. Within free_km delivery is free.",
+    "free_km": 3,
+    "base_charge": 80,
+    "per_km": 25,
+    "max_km": 10,
+    "areas": [
+      {
+        "name": "Gulberg",
+        "km": 1
+      },
+      {
+        "name": "Shadman",
+        "km": 4
+      },
+      {
+        "name": "Model Town",
+        "km": 5
+      },
+      {
+        "name": "Cantt",
+        "km": 6
+      },
+      {
+        "name": "DHA",
+        "km": 8
+      },
+      {
+        "name": "Bahria Town",
+        "km": 22
+      }
+    ]
+  },
+  "items": []
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 5 (Frontend: customer chat) -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2e2a6b">
+<title>Order Chat | Servio</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="theme-indigo chat-page">
+
+<div class="chat-app">
+  <!-- Header: dukaan ka naam, online, user + log out -->
+  <header class="cx-head">
+    <div class="cx-avatar" id="shop-avatar" aria-hidden="true">S</div>
+    <div class="cx-title">
+      <h1 class="biz-name">Servio</h1>
+      <p><span class="cx-dot" aria-hidden="true"></span> Online · replies in seconds</p>
+    </div>
+    <div class="cx-user">
+      <a class="cx-call" id="call-shop" href="#" hidden aria-label="Call the shop" title="Call the shop">📞<span> Call</span></a>
+      <a class="cx-call wa" id="wa-shop" href="#" hidden target="_blank" rel="noopener" aria-label="WhatsApp the shop" title="WhatsApp the shop (works on laptop too)">💬<span> WhatsApp</span></a>
+      <a class="cx-link" href="/" data-platform>All shops</a>
+      <a class="cx-link" href="/my-orders">My orders</a>
+      <span id="user-name"></span>
+      <button id="logout" type="button">Log out</button>
+    </div>
+  </header>
+
+  <!-- Order status bar: order chalta ho to nazar aata hai (har 5 second update) -->
+  <section class="cx-status" id="status" hidden aria-live="polite">
+    <div class="cx-status-top">
+      <strong id="status-title">Order</strong>
+      <span id="status-time"></span>
+    </div>
+    <ol class="cx-steps" id="status-steps">
+      <li data-step="new">Sent</li>
+      <li data-step="quoted">Time given</li>
+      <li data-step="confirmed">Preparing</li>
+      <li data-step="ready">Ready</li>
+    </ol>
+  </section>
+
+  <!-- Messages -->
+  <main class="cx-log" id="log" aria-live="polite">
+    <div class="cx-welcome">
+      <div class="cx-welcome-avatar" id="welcome-avatar" aria-hidden="true">S</div>
+      <h2>Welcome to <span class="biz-name">Servio</span></h2>
+      <p>Order in seconds, no waiting on the phone.</p>
+      <ul class="cx-tips">
+        <li><span aria-hidden="true">⌨️</span> Type it: <em id="tip-example">2 chai aur 1 sandwich</em></li>
+        <li><span aria-hidden="true">👆</span> Or tap the buttons</li>
+        <li><span aria-hidden="true">🎤</span> Or speak in Urdu / English</li>
+      </ul>
+    </div>
+  </main>
+
+  <!-- Quick buttons + likhne ki jagah -->
+  <footer class="cx-foot">
+    <div class="cx-quick" aria-label="Quick actions">
+      <button type="button" data-quick="menu">📋 <span id="q-menu">Menu</span></button>
+      <button type="button" data-quick="status">📍 Where is my order?</button>
+      <button type="button" class="cx-cart-fab" id="cart-fab" hidden aria-label="Open cart">🛒 <span id="cart-fab-text">0</span></button>
+    </div>
+    <form class="cx-composer" id="form">
+      <button type="button" class="cx-lang" id="lang" title="Voice language">EN</button>
+      <button type="button" class="cx-mic" id="mic" title="Speak your order" aria-label="Speak your order">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg>
+      </button>
+      <input id="input" autocomplete="off" placeholder="Type your order…" aria-label="Message">
+      <button type="submit" class="cx-send" id="send" aria-label="Send">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>
+      </button>
+    </form>
+  </footer>
+</div>
+
+<!-- Cart: laptop pe chat ke saath, mobile pe neeche "🛒" button se khulta hai -->
+<aside class="cx-cart" id="cart" aria-label="Your cart">
+  <div class="cx-cart-head">
+    <h2>🛒 Your cart</h2>
+    <button type="button" class="cx-cart-close" id="cart-close" aria-label="Close cart">✕</button>
+  </div>
+  <ul class="cx-cart-lines" id="cart-lines"></ul>
+  <div class="cx-cart-empty" id="cart-empty">
+    <p><b>Your cart is empty.</b></p>
+    <p>Type your order in the chat, e.g. <em id="cart-example">2 zinger aur 1 coke</em>, or open the menu.</p>
+  </div>
+  <p class="cx-cart-note" id="cart-note" hidden></p>
+  <div class="cx-cart-foot" id="cart-foot">
+    <div class="cx-cart-total"><span>Subtotal</span><b id="cart-total">Rs 0</b></div>
+    <button type="button" class="cx-cart-place" id="cart-place">Place order</button>
+    <div class="cx-cart-more">
+      <button type="button" id="cart-menu">+ Add more</button>
+      <button type="button" id="cart-clear" class="danger">Clear cart</button>
+    </div>
+  </div>
+</aside>
+
+<!-- Place order se pehle: "People also buy" -->
+<dialog class="cx-suggest" id="suggest" aria-labelledby="suggest-title">
+  <h2 id="suggest-title">People also buy</h2>
+  <p class="muted" id="suggest-sub">Customers often add these with your order.</p>
+  <div class="cx-suggest-list" id="suggest-list"></div>
+  <div class="cx-suggest-foot">
+    <button type="button" class="ghost" id="suggest-back">Back</button>
+    <button type="button" class="primary" id="suggest-place">Place order now</button>
+  </div>
+</dialog>
+
+<script src="/static/auth.js"></script>
+<script src="/static/photos.js"></script>
+<script src="/static/voice.js"></script>
+<script src="/static/chat.js"></script>
+</body>
+</html>

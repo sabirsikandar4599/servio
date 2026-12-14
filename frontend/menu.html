@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 7 (Frontend: menu & prices). Owner / manager apne items, prices aur stock khud badlein. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu & prices | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="theme-forest">
+<header class="topbar">
+  <h1 class="biz-name">Servio</h1>
+  <nav id="staff-nav" class="tabs" aria-label="Staff pages"></nav>
+  <div class="userbar"><span id="user-name"></span><button id="logout" type="button">Log out</button></div>
+</header>
+
+<main class="report menu-admin">
+  <div class="controls">
+    <h2>Menu &amp; prices</h2>
+    <input type="search" id="search" placeholder="Search items or categories" aria-label="Search items">
+    <button type="button" class="primary-btn" id="add">+ Add item</button>
+  </div>
+  <p class="muted">Changes show in the chatbot straight away. Stock goes down by itself when an order is confirmed.</p>
+  <p class="error" id="page-error" role="alert"></p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Item</th><th>Category</th><th>Unit</th><th class="num">Price</th><th class="num">Stock</th><th></th></tr></thead>
+      <tbody id="rows"><tr><td colspan="6">Loading…</td></tr></tbody>
+    </table>
+  </div>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <form id="form" method="dialog" novalidate>
+    <h3 id="dlg-title">Add item</h3>
+    <div class="ph-box">
+      <span class="ph-prev" id="ph-prev" aria-hidden="true"></span>
+      <div>
+        <strong>Photo</strong>
+        <p class="ph-note" id="ph-note">Customers see this photo on your page.</p>
+        <label class="ph-pick" id="ph-pick">Upload my own photo<input type="file" id="f-photo" accept="image/jpeg,image/png,image/webp" hidden></label>
+        <button type="button" class="link-btn danger" id="ph-del" hidden>Remove my photo</button>
+      </div>
+    </div>
+    <label for="f-name">Item name</label>
+    <input id="f-name" required maxlength="60">
+    <label for="f-category">Category</label>
+    <input id="f-category" list="cats" maxlength="40">
+    <datalist id="cats"></datalist>
+    <div class="two">
+      <div><label for="f-unit">Sold by</label>
+        <select id="f-unit">
+          <option value="piece">piece</option><option value="pack">pack</option><option value="dozen">dozen</option>
+          <option value="kg">kg</option><option value="litre">litre</option>
+        </select></div>
+      <div><label for="f-stock">Stock</label><input id="f-stock" type="number" min="0" step="0.5" value="50"></div>
+    </div>
+    <div id="one-price"><label for="f-price">Price (Rs)</label><input id="f-price" type="number" min="1" step="1"></div>
+    <fieldset id="sizes-box">
+      <legend>Sizes (optional)</legend>
+      <div id="sizes"></div>
+      <button type="button" class="link-btn" id="add-size">+ Add size</button>
+    </fieldset>
+    <p class="error" id="dlg-error" role="alert"></p>
+    <div class="dlg-actions">
+      <button type="button" class="link-btn" id="cancel">Cancel</button>
+      <button type="submit" class="primary-btn" id="save">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/static/auth.js?v=21"></script>
+<script src="/static/photos.js"></script>
+<script src="/static/menu.js?v=21"></script>
+</body>
+</html>

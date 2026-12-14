@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 5 (Frontend). Customer ka pehla page: sign in. Staff ka login alag hai: /staff -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="auth-body theme-plum">
+<main class="auth-wrap">
+  <a class="brand" href="/">Servio</a>
+  <p class="tagline" id="tagline">Order by chat</p>
+
+  <form class="auth-card" id="form" novalidate>
+    <h2>Sign in</h2>
+    <p class="muted">Welcome back! Sign in to place your order.</p>
+
+    <label for="username">Phone number or email</label>
+    <input id="username" autocomplete="username" placeholder="03001234567 or ali@gmail.com" autocapitalize="none" required>
+
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <a class="forgot-link" href="/forgot">Forgot password?</a>
+
+    <p class="error" id="error" role="alert"></p>
+    <button type="submit" class="primary-btn">Sign in</button>
+    <div id="google-slot" class="google-slot"></div>
+    <p class="auth-note">New here? <a href="/signup">Create an account</a></p>
+  </form>
+
+  <!-- Sirf Servio ke apne page pe: dukaan wale yahan se -->
+  <div class="auth-card owner-box" id="owner-box" hidden>
+    <h3>Own a shop?</h3>
+    <p class="muted">Make your own ordering chatbot in 2 minutes. No customer account needed.</p>
+    <a class="primary-btn ghost" href="/setup">Create your chatbot →</a>
+    <p class="auth-note">Shop staff or Servio admin? <a href="/staff">Staff sign in</a></p>
+  </div>
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script>
+if (getToken("customer")) location.replace(homeFor("customer"));
+setupGoogleButton("google-slot", "error");
+if (SHOP) {
+  loadBusiness().then(b => {
+    document.getElementById("tagline").textContent = `${b.labels.tagline || "Order by chat"} · ${b.name}`;
+  });
+} else {                                  // Servio ka apna sign in: saari dukaanein ek account se
+  document.getElementById("tagline").textContent = "Sign in once and order from every shop on Servio";
+  document.getElementById("owner-box").hidden = false;
+}
+
+document.getElementById("form").onsubmit = async e => {
+  e.preventDefault();
+  const error = document.getElementById("error");
+  error.textContent = "";
+  const res = await fetch("/api/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      area: "customer",
+      username: document.getElementById("username").value,
+      password: document.getElementById("password").value,
+    }),
+  });
+  const data = await res.json();
+  if (!res.ok) { error.textContent = data.detail || "Could not sign in."; return; }
+  saveLogin("customer", data);
+  location.href = homeFor("customer");
+};
+</script>
+</body>
+</html>

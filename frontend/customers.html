@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 7 (Frontend: manager pages). Manager aur admin dekh sakte hain. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customers | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="theme-wine">
+<header class="topbar">
+  <h1 class="biz-name">Servio</h1>
+  <nav id="staff-nav" class="tabs" aria-label="Staff pages"></nav>
+  <div class="userbar"><span id="user-name"></span><button id="logout" type="button">Log out</button></div>
+</header>
+
+<main class="report">
+  <div class="controls">
+    <h2>Customers</h2>
+    <input type="search" id="search" placeholder="Search name, phone or email" aria-label="Search customers">
+  </div>
+
+  <dl class="figures three">
+    <div><dt>Customers</dt><dd id="f-count">…</dd></div>
+    <div><dt>Ordered at least once</dt><dd id="f-active">…</dd></div>
+    <div class="grand"><dt>Total spent</dt><dd id="f-spent">…</dd></div>
+  </dl>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Name</th><th>Phone</th><th>Email</th><th class="num">Orders</th><th class="num">Spent</th><th>Last order</th><th>Joined</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script src="/static/customers.js?v=21"></script>
+</body>
+</html>

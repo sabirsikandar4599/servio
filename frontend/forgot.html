@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 5 (Frontend). Forgot password: email pe reset link -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forgot password | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="auth-body theme-plum">
+<main class="auth-wrap">
+  <a class="brand small" href="/">Servio</a>
+  <form class="auth-card" id="form" novalidate>
+    <h2>Forgot your password?</h2>
+    <p class="muted">Enter the email on your account. We will send you a link to set a new password.</p>
+
+    <label for="email">Email</label>
+    <input id="email" type="email" autocomplete="email" placeholder="ali@gmail.com" autocapitalize="none" required>
+
+    <p class="error" id="error" role="alert"></p>
+    <p class="success" id="done" role="status" hidden></p>
+    <button type="submit" class="primary-btn" id="send">Send reset link</button>
+    <p class="field-hint">Signed up with only a phone number? Please ask the restaurant to help you.</p>
+  </form>
+  <p class="auth-note"><a href="/signin">← Back to sign in</a></p>
+</main>
+
+<script>
+document.getElementById("form").onsubmit = async e => {
+  e.preventDefault();
+  const error = document.getElementById("error");
+  const done = document.getElementById("done");
+  const email = document.getElementById("email").value.trim();
+  error.textContent = "";
+  done.hidden = true;
+  const res = await fetch("/api/forgot", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email }),
+  });
+  const data = await res.json();
+  if (!res.ok) { error.textContent = data.detail || "Something went wrong."; return; }
+  done.textContent = `If ${email} has a Servio account, a reset link is on its way. Please check your inbox (and spam). The link works for 30 minutes.`;
+  done.hidden = false;
+};
+</script>
+</body>
+</html>

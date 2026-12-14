@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 7 (Frontend: manager pages). Sirf admin: business type badalna (restaurant, meat shop, grocery). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="theme-teal">
+<header class="topbar">
+  <h1 class="biz-name">Servio</h1>
+  <nav id="staff-nav" class="tabs" aria-label="Staff pages"></nav>
+  <div class="userbar"><span id="user-name"></span><button id="logout" type="button">Log out</button></div>
+</header>
+
+<main class="report">
+  <div class="controls"><h2>All shops</h2></div>
+  <p class="muted">Every shop runs at the same time on its own link. Shop owners create their own shop and chatbot
+    from the <a href="/setup">setup page</a>.</p>
+
+  <div class="biz-grid" id="grid"></div>
+  <p class="error" id="error" role="alert"></p>
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script src="/static/business.js?v=21"></script>
+</body>
+</html>

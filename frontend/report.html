@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- OWNER: Member 7 (Frontend: manager report). Daily / weekly / monthly, chart aur CSV. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report | Servio</title>
+<link rel="stylesheet" href="/static/style.css?v=21">
+</head>
+<body class="theme-ocean">
+<header class="topbar">
+  <h1 class="biz-name">Servio</h1>
+  <nav id="staff-nav" class="tabs" aria-label="Staff pages"></nav>
+  <div class="userbar"><span id="user-name"></span><button id="logout" type="button">Log out</button></div>
+</header>
+
+<main class="report">
+  <div class="controls">
+    <h2>Report · <span class="biz-name">Servio</span></h2>
+    <div class="seg" role="group" aria-label="Report period">
+      <button type="button" data-period="daily" aria-pressed="true">Daily</button>
+      <button type="button" data-period="weekly" aria-pressed="false">Weekly</button>
+      <button type="button" data-period="monthly" aria-pressed="false">Monthly</button>
+    </div>
+    <label for="day" id="day-label">Date</label>
+    <input type="date" id="day">
+    <button type="button" class="outline-btn" id="csv">Download CSV</button>
+  </div>
+  <p class="muted" id="range"></p>
+
+  <dl class="figures">
+    <div><dt>Orders</dt><dd id="f-orders">…</dd></div>
+    <div><dt id="t-sales">Sales</dt><dd id="f-items">…</dd></div>
+    <div><dt>Delivery charges</dt><dd id="f-delivery">…</dd></div>
+    <div class="grand"><dt>Total sales</dt><dd id="f-total">…</dd></div>
+  </dl>
+
+  <section class="chart-card" id="chart-card" hidden>
+    <h3 id="chart-title">Sales per day</h3>
+    <div id="chart" class="day-chart"></div>
+  </section>
+
+  <h3>Top items</h3>
+  <table>
+    <thead><tr><th>Item</th><th class="num">Quantity</th><th class="num">Sales</th><th style="width:30%"></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <h3>Busy hours</h3>
+  <p id="busy-text" class="muted"></p>
+  <div id="hours" class="hour-chart"></div>
+  <div id="weekdays" class="weekday-row"></div>
+
+  <h3>Customer rating</h3>
+  <div id="rating"></div>
+
+  <h3>Order types</h3>
+  <div id="types"></div>
+
+  <h3>Low stock</h3>
+  <div id="low"></div>
+
+</main>
+
+<script src="/static/auth.js?v=21"></script>
+<script src="/static/report.js?v=21"></script>
+</body>
+</html>
